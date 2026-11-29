@@ -1,5 +1,14 @@
 [
   {
+    "id": 40999,
+    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+    "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-11-29T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+  },
+  {
     "id": 40998,
     "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo…\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
@@ -79,14 +88,5 @@
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-11-27T14:52:40Z",
     "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/"
-  },
-  {
-    "id": 40989,
-    "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
-    "summary": "Nearly 650 employees at ArianeGroup’s facility in Bremen, Germany, participated in a 24-hour strike on 24 November. The facility is responsible for the production of Ariane 6 upper stages. In a statement published on 24 November, German trade union IG Metall announced that nearly 39,000 employees at 22 facilities across northern Germany had participated in […]\nThe post Hundreds of ArianeGroup Workers Strike in Bremen appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Hundreds-of-ArianeGroup-Workers-Strike-in-Bremen.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-11-27T14:32:07Z",
-    "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/"
   }
 ]

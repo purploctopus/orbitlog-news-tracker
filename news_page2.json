@@ -1,5 +1,14 @@
 [
   {
+    "id": 40989,
+    "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
+    "summary": "Nearly 650 employees at ArianeGroup’s facility in Bremen, Germany, participated in a 24-hour strike on 24 November. The facility is responsible for the production of Ariane 6 upper stages. In a statement published on 24 November, German trade union IG Metall announced that nearly 39,000 employees at 22 facilities across northern Germany had participated in […]\nThe post Hundreds of ArianeGroup Workers Strike in Bremen appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Hundreds-of-ArianeGroup-Workers-Strike-in-Bremen.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-11-27T14:32:07Z",
+    "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/"
+  },
+  {
     "id": 40988,
     "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
     "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]",
@@ -79,14 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-11-26T01:27:58Z",
     "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
-  },
-  {
-    "id": 40979,
-    "title": "FCC Approves Elon Musk’s One Million Orbital Data Centers",
-    "summary": "FCC Chairman Brendan Carr announced today that the FCC has approved Elon Musk’s request to launch one million satellites to low Earth orbit to serve as data centers in space. […]",
-    "imageUrl": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f1fa-1f1f8.png",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-11-26T00:42:50Z",
-    "url": "https://spacepolicyonline.com/news/fcc-approves-elon-musks-one-million-orbital-data-centers/"
   }
 ]
