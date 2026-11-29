@@ -1,5 +1,23 @@
 [
   {
+    "id": 40982,
+    "title": "Seeking Refuge on Resolution Island",
+    "summary": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-11-26T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/"
+  },
+  {
+    "id": 40980,
+    "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
+    "summary": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261125_Starmind_rendering.jpeg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-11-26T01:27:58Z",
+    "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
+  },
+  {
     "id": 40979,
     "title": "FCC Approves Elon Musk’s One Million Orbital Data Centers",
     "summary": "FCC Chairman Brendan Carr announced today that the FCC has approved Elon Musk’s request to launch one million satellites to low Earth orbit to serve as data centers in space. […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-11-25T14:56:54Z",
     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/"
-  },
-  {
-    "id": 40971,
-    "title": "APOD: 2026 November 25 – SPHEREx Seeing Through Dust",
-    "summary": "APOD Science APOD APOD: 2026 November 25 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
-    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-25T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/"
-  },
-  {
-    "id": 40970,
-    "title": "Georgia’s Pecan Belt",
-    "summary": "Since an early-1900s planting boom, orchards along the Flint River in southwest Georgia have become a center of U.S. pecan production.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia%E2%80%99s-pecan-belt/georgiapecans_oli_20261023.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-25T05:00:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/"
   }
 ]
