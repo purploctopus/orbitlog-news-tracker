@@ -1,5 +1,32 @@
 [
   {
+    "id": 40991,
+    "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+    "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-11-27T15:01:00Z",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/"
+  },
+  {
+    "id": 40990,
+    "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
+    "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival…\nThe post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/23529451-6CE1-4D52-97E8-7B3632FF058C.jpeg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-11-27T14:52:40Z",
+    "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/"
+  },
+  {
+    "id": 40989,
+    "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
+    "summary": "Nearly 650 employees at ArianeGroup’s facility in Bremen, Germany, participated in a 24-hour strike on 24 November. The facility is responsible for the production of Ariane 6 upper stages. In a statement published on 24 November, German trade union IG Metall announced that nearly 39,000 employees at 22 facilities across northern Germany had participated in […]\nThe post Hundreds of ArianeGroup Workers Strike in Bremen appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Hundreds-of-ArianeGroup-Workers-Strike-in-Bremen.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-11-27T14:32:07Z",
+    "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/"
+  },
+  {
     "id": 40988,
     "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
     "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-11-26T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/"
-  },
-  {
-    "id": 40982,
-    "title": "Seeking Refuge on Resolution Island",
-    "summary": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-26T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/"
-  },
-  {
-    "id": 40980,
-    "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
-    "summary": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261125_Starmind_rendering.jpeg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-11-26T01:27:58Z",
-    "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
-  },
-  {
-    "id": 40979,
-    "title": "FCC Approves Elon Musk’s One Million Orbital Data Centers",
-    "summary": "FCC Chairman Brendan Carr announced today that the FCC has approved Elon Musk’s request to launch one million satellites to low Earth orbit to serve as data centers in space. […]",
-    "imageUrl": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f1fa-1f1f8.png",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-11-26T00:42:50Z",
-    "url": "https://spacepolicyonline.com/news/fcc-approves-elon-musks-one-million-orbital-data-centers/"
   }
 ]
