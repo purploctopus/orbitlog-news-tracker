@@ -1,5 +1,41 @@
 [
   {
+    "id": 41014,
+    "title": "Starship V3 build and test timelines point toward rapid cadence",
+    "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is…\r\nThe post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-01T15:44:49Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+  },
+  {
+    "id": 41013,
+    "title": "Swedish MPs Want to Send Astronaut to the Moon by 2036",
+    "summary": "Six members of Sweden’s Liberal Party have submitted a motion to the country’s parliament calling for the adoption of a national objective to send a Swedish astronaut to the Moon by 2036. The motion, submitted on 27 November, is part of a broader proposal that includes six motions aimed at strengthening Sweden’s position in the […]\nThe post Swedish MPs Want to Send Astronaut to the Moon by 2036 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Swedish-MPs-Want-to-Send-Astronaut-to-the-Moon-by-2036.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-01T13:22:30Z",
+    "url": "https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/"
+  },
+  {
+    "id": 41012,
+    "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+    "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […]\nThe post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-01T11:00:00Z",
+    "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/"
+  },
+  {
+    "id": 41010,
+    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+    "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-01T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+  },
+  {
     "id": 41011,
     "title": "Nor’easter Churns Atlantic Waters",
     "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
@@ -52,41 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-11-30T11:54:30Z",
     "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/"
-  },
-  {
-    "id": 41003,
-    "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-    "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-30T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
-  },
-  {
-    "id": 41004,
-    "title": "Alpenglow Bathes Himalayas in Gold",
-    "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-30T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
-  },
-  {
-    "id": 41002,
-    "title": "Pakistan’s First Astronaut Returns to Earth on Shenzhou-23",
-    "summary": "Pakistan’s first astronaut returned to Earth today after 5 days on China’s Tiangong space station. Muhammad Zeeshan Ali launched on Tuesday (EST) on Shenzhou-24 with two Chinese taikonauts and came […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/11/Shenzhou-23-up-300x218.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-11-30T01:49:25Z",
-    "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/"
-  },
-  {
-    "id": 41001,
-    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-    "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-29T20:17:39Z",
-    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
   }
 ]
