@@ -1,5 +1,32 @@
 [
   {
+    "id": 41037,
+    "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+    "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T07:56:43Z",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+  },
+  {
+    "id": 41036,
+    "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+    "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T07:12:31Z",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+  },
+  {
+    "id": 41034,
+    "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+    "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
+  },
+  {
     "id": 41035,
     "title": "America’s First Homestead Claim",
     "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-02T18:18:09Z",
     "url": "https://www.nasa.gov/image-article/approach-above-africa/"
-  },
-  {
-    "id": 41027,
-    "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-    "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/10/1-closeup-of-teghaza-001-mars-meteorite.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T17:55:37Z",
-    "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
-  },
-  {
-    "id": 41026,
-    "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-    "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
-    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T17:04:56Z",
-    "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
-  },
-  {
-    "id": 41025,
-    "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
-    "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […]\nThe post Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Portugal-Moves-Ahead-With-Plans-for-Second-Launch-Site-on-Santa-Maria.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-02T15:39:52Z",
-    "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/"
   }
 ]

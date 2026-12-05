@@ -1,5 +1,32 @@
 [
   {
+    "id": 41027,
+    "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+    "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/10/1-closeup-of-teghaza-001-mars-meteorite.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T17:55:37Z",
+    "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
+  },
+  {
+    "id": 41026,
+    "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+    "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
+    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T17:04:56Z",
+    "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
+  },
+  {
+    "id": 41025,
+    "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
+    "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […]\nThe post Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Portugal-Moves-Ahead-With-Plans-for-Second-Launch-Site-on-Santa-Maria.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-02T15:39:52Z",
+    "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/"
+  },
+  {
     "id": 41024,
     "title": "Basalt Space: Why we’re here.",
     "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […]\nThe post Basalt Space: Why we’re here. appeared first on SpaceNews.",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-01T17:00:05Z",
     "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
-  },
-  {
-    "id": 41017,
-    "title": "Hubble Spots Sea of Stars",
-    "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-01T16:13:32Z",
-    "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
-  },
-  {
-    "id": 41015,
-    "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-    "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261130-Spectrum-Super-Heavy.png",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-01T15:47:48Z",
-    "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/"
-  },
-  {
-    "id": 41016,
-    "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-    "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […]\nThe post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/osom-logo-square.png?fit=1024%2C1024&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-01T15:45:53Z",
-    "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/"
   }
 ]
