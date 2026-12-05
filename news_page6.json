@@ -1,5 +1,41 @@
 [
   {
+    "id": 41010,
+    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+    "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-01T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+  },
+  {
+    "id": 41011,
+    "title": "Nor’easter Churns Atlantic Waters",
+    "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-01T05:00:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/"
+  },
+  {
+    "id": 41009,
+    "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+    "summary": "As 2026 draws toward its final month, this week features a relatively light menu of…\r\nThe post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706.jpeg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-11-30T21:17:30Z",
+    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/"
+  },
+  {
+    "id": 41008,
+    "title": "Hubble Studies Galaxy Similar to Milky Way",
+    "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-11-30T16:16:57Z",
+    "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+  },
+  {
     "id": 41007,
     "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
     "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]\nThe post OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight. appeared first on SpaceNews.",
@@ -52,41 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-11-30T01:49:25Z",
     "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/"
-  },
-  {
-    "id": 41001,
-    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-    "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-29T20:17:39Z",
-    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
-  },
-  {
-    "id": 41000,
-    "title": "What’s Happening in Space Policy November 29-December 5, 2026",
-    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/11/House-2027-schedule-266x300.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-11-29T18:38:06Z",
-    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/"
-  },
-  {
-    "id": 40999,
-    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-    "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-29T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
-  },
-  {
-    "id": 40998,
-    "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo…\r\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-11-28T21:44:33Z",
-    "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"
   }
 ]

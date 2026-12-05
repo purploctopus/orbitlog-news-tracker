@@ -1,5 +1,41 @@
 [
   {
+    "id": 41031,
+    "title": "Latitude advances Zephyr second stage from factory to test stand",
+    "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the…\nThe post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-02T21:48:23Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/"
+  },
+  {
+    "id": 41029,
+    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+    "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.   The evening began with remarks from […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T20:22:56Z",
+    "url": "https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+  },
+  {
+    "id": 41030,
+    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+    "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.   The evening began with remarks from […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T20:22:56Z",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+  },
+  {
+    "id": 41028,
+    "title": "Approach Above Africa",
+    "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T18:18:09Z",
+    "url": "https://www.nasa.gov/image-article/approach-above-africa/"
+  },
+  {
     "id": 41027,
     "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
     "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
@@ -52,41 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-02T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/"
-  },
-  {
-    "id": 41022,
-    "title": "Shades of Autumn and Winter in Japan",
-    "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
-  },
-  {
-    "id": 41020,
-    "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-    "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […]\nThe post Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?fit=1024%2C1024&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-02T04:08:48Z",
-    "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/"
-  },
-  {
-    "id": 41019,
-    "title": "NASA Launches Foundation Model to Support Medical Research",
-    "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-01T20:00:48Z",
-    "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/"
-  },
-  {
-    "id": 41018,
-    "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-    "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-01T17:00:05Z",
-    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
   }
 ]
