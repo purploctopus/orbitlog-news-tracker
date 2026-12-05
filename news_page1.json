@@ -1,5 +1,14 @@
 [
   {
+    "id": 41062,
+    "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+    "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-05T18:44:12Z",
+    "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+  },
+  {
     "id": 41061,
     "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
     "summary": "The European Space Agency (ESA) will ask its member states to approve the redirection of €260 million in existing funding to support a new set of exploration priorities. The funding will be drawn from three existing exploration programmes in which resources have been freed up as a result of decisions taken by the United States. […]\nThe post ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects appeared first on European Spaceflight.",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-04T15:22:27Z",
     "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
-  },
-  {
-    "id": 41052,
-    "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
-    "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement secured to Hisdesat in early October. The agreement […]\nThe post Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Spain-Awards-Hisdesat-E2.48-Million-Military-Satellite-Imagery-Contract.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-04T15:04:15Z",
-    "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/"
   }
 ]
