@@ -1,5 +1,23 @@
 [
   {
+    "id": 41003,
+    "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+    "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-11-30T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+  },
+  {
+    "id": 41004,
+    "title": "Alpenglow Bathes Himalayas in Gold",
+    "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-11-30T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+  },
+  {
     "id": 41002,
     "title": "Pakistan’s First Astronaut Returns to Earth on Shenzhou-23",
     "summary": "Pakistan’s first astronaut returned to Earth today after 5 days on China’s Tiangong space station. Muhammad Zeeshan Ali launched on Tuesday (EST) on Shenzhou-24 with two Chinese taikonauts and came […]",
@@ -70,23 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-11-28T10:11:47Z",
     "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/"
-  },
-  {
-    "id": 40994,
-    "title": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
-    "summary": "German rocket builder HyImpulse has completed the first hot-fire test of its HyPLOX-90 hybrid rocket motor equipped with a thrust vector control system, marking a milestone in the development of its SL1 orbital launch vehicle. HyImpulse announced the successful test in a 27 November update. Speaking to European Spaceflight, the company confirmed that the test […]\r\nThe post HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/11/HyImpulse-Completes-First-Hot-Fire-Test-with-SL1-Thrust-Vector-Control-System.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-11-28T06:00:22Z",
-    "url": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/"
-  },
-  {
-    "id": 40993,
-    "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-    "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-11-28T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
   }
 ]

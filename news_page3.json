@@ -1,5 +1,23 @@
 [
   {
+    "id": 41044,
+    "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+    "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T19:27:00Z",
+    "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/"
+  },
+  {
+    "id": 41043,
+    "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+    "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […]\nThe post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-03T18:19:00Z",
+    "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/"
+  },
+  {
     "id": 41042,
     "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
     "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-03T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
-  },
-  {
-    "id": 41035,
-    "title": "America’s First Homestead Claim",
-    "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-03T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/"
-  },
-  {
-    "id": 41033,
-    "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-    "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […]\nThe post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square1.png?fit=1024%2C1024&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-03T02:00:00Z",
-    "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/"
   }
 ]

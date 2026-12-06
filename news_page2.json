@@ -1,5 +1,23 @@
 [
   {
+    "id": 41054,
+    "title": "Artemis III Crew Inspects Orion",
+    "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-04T17:19:39Z",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+  },
+  {
+    "id": 41053,
+    "title": "NASA, Italy to Provide Update on Moon Base Plans",
+    "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-04T15:22:27Z",
+    "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+  },
+  {
     "id": 41052,
     "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
     "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement secured to Hisdesat in early October. The agreement […]\nThe post Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract appeared first on European Spaceflight.",
@@ -70,23 +88,5 @@
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-03T21:01:59Z",
     "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/"
-  },
-  {
-    "id": 41044,
-    "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-    "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-03T19:27:00Z",
-    "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/"
-  },
-  {
-    "id": 41043,
-    "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-    "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […]\nThe post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-03T18:19:00Z",
-    "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/"
   }
 ]
