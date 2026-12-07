@@ -1,5 +1,14 @@
 [
   {
+    "id": 41065,
+    "title": "What’s Happening in Space Policy December 6-12, 2026",
+    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 6-12, 2026 and any insight we can offer about them. The House and Senate are in session […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-06T22:40:40Z",
+    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/"
+  },
+  {
     "id": 41064,
     "title": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
     "summary": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator’s launch. The flight had previously been expected to take place before the end of 2026. In a 3 December update, DLR revealed that ReFEx is […]\nThe post Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027 appeared first on European Spaceflight.",
@@ -79,14 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-12-04T21:48:47Z",
     "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
-  },
-  {
-    "id": 41055,
-    "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-    "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for…\nThe post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-04T21:08:03Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"
   }
 ]
