@@ -1,5 +1,32 @@
 [
   {
+    "id": 41038,
+    "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
+    "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […]\nThe post European Crew Launch Capability Could Require Second Ariane 6 Launch Pad appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-03T14:01:21Z",
+    "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/"
+  },
+  {
+    "id": 41037,
+    "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+    "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T07:56:43Z",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+  },
+  {
+    "id": 41036,
+    "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+    "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T07:12:31Z",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+  },
+  {
     "id": 41034,
     "title": "APOD: 2026 December 3 – The Dragon’s Egg",
     "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-02T20:22:56Z",
     "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
-  },
-  {
-    "id": 41028,
-    "title": "Approach Above Africa",
-    "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T18:18:09Z",
-    "url": "https://www.nasa.gov/image-article/approach-above-africa/"
-  },
-  {
-    "id": 41027,
-    "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-    "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/10/1-closeup-of-teghaza-001-mars-meteorite.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T17:55:37Z",
-    "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
-  },
-  {
-    "id": 41026,
-    "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-    "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
-    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T17:04:56Z",
-    "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
   }
 ]

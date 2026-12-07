@@ -1,5 +1,32 @@
 [
   {
+    "id": 41048,
+    "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+    "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-04T01:38:38Z",
+    "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
+  },
+  {
+    "id": 41047,
+    "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
+    "summary": "NASA announced this afternoon that Lori Glaze will retire at the end of the month. Glaze heads the Human Spaceflight Mission Directorate that oversees the Artemis lunar program, the International […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2024/10/lori-Glaze-217x300.webp",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-03T23:34:08Z",
+    "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/"
+  },
+  {
+    "id": 41046,
+    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+    "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T21:14:28Z",
+    "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
+  },
+  {
     "id": 41045,
     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on…\nThe post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com.",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-03T15:40:36Z",
     "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/"
-  },
-  {
-    "id": 41038,
-    "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
-    "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […]\nThe post European Crew Launch Capability Could Require Second Ariane 6 Launch Pad appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-03T14:01:21Z",
-    "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/"
-  },
-  {
-    "id": 41037,
-    "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-    "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-03T07:56:43Z",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
-  },
-  {
-    "id": 41036,
-    "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-    "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-03T07:12:31Z",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
   }
 ]

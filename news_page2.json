@@ -1,5 +1,32 @@
 [
   {
+    "id": 41058,
+    "title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
+    "summary": "A new report from the National Academies of Sciences, Engineering, and Medicine calls on NASA’s Goddard Space Flight Center to focus on restoring trust after the past two years of […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/goddard-rpt-slide-300x151.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-05T03:05:15Z",
+    "url": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/"
+  },
+  {
+    "id": 41057,
+    "title": "Sols 5091-5096: The Little Camera That Could",
+    "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-05T00:20:06Z",
+    "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+  },
+  {
+    "id": 41056,
+    "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+    "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more than 20 times the speed of sound, powering its payloads to their destination orbits. Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites and deployed all five craft over the course of the roughly two-hour mission.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-04T21:48:47Z",
+    "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
+  },
+  {
     "id": 41055,
     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for…\nThe post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com.",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-04T05:01:00Z",
     "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
-  },
-  {
-    "id": 41048,
-    "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-    "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-04T01:38:38Z",
-    "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
-  },
-  {
-    "id": 41047,
-    "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
-    "summary": "NASA announced this afternoon that Lori Glaze will retire at the end of the month. Glaze heads the Human Spaceflight Mission Directorate that oversees the Artemis lunar program, the International […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2024/10/lori-Glaze-217x300.webp",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-03T23:34:08Z",
-    "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/"
-  },
-  {
-    "id": 41046,
-    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-    "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-03T21:14:28Z",
-    "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
   }
 ]
