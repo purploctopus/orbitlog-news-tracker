@@ -1,5 +1,50 @@
 [
   {
+    "id": 41051,
+    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+    "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+    "imageUrl": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-04T15:01:22Z",
+    "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+  },
+  {
+    "id": 41049,
+    "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+    "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-04T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
+  },
+  {
+    "id": 41050,
+    "title": "Major Storm Soaks Southern California",
+    "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-04T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+  },
+  {
+    "id": 41048,
+    "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+    "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-04T01:38:38Z",
+    "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
+  },
+  {
+    "id": 41047,
+    "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
+    "summary": "NASA announced this afternoon that Lori Glaze will retire at the end of the month. Glaze heads the Human Spaceflight Mission Directorate that oversees the Artemis lunar program, the International […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2024/10/lori-Glaze-217x300.webp",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-03T23:34:08Z",
+    "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/"
+  },
+  {
     "id": 41046,
     "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
     "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
@@ -43,50 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-03T18:00:00Z",
     "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
-  },
-  {
-    "id": 41041,
-    "title": "I Am Artemis: Patricia Ortiz",
-    "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-03T17:00:00Z",
-    "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
-  },
-  {
-    "id": 41040,
-    "title": "The threats to space and the space industry in 2027",
-    "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […]\nThe post The threats to space and the space industry in 2027 appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-icon-awarrds-2000-1500.jpg?fit=1024%2C768&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-03T16:44:38Z",
-    "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/"
-  },
-  {
-    "id": 41039,
-    "title": "Astronaut Installs IROSA",
-    "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-03T15:40:36Z",
-    "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/"
-  },
-  {
-    "id": 41038,
-    "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
-    "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […]\nThe post European Crew Launch Capability Could Require Second Ariane 6 Launch Pad appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-03T14:01:21Z",
-    "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/"
-  },
-  {
-    "id": 41037,
-    "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-    "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-03T07:56:43Z",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
   }
 ]

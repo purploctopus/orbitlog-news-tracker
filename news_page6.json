@@ -1,5 +1,50 @@
 [
   {
+    "id": 41041,
+    "title": "I Am Artemis: Patricia Ortiz",
+    "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T17:00:00Z",
+    "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
+  },
+  {
+    "id": 41040,
+    "title": "The threats to space and the space industry in 2027",
+    "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […]\nThe post The threats to space and the space industry in 2027 appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-icon-awarrds-2000-1500.jpg?fit=1024%2C768&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-03T16:44:38Z",
+    "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/"
+  },
+  {
+    "id": 41039,
+    "title": "Astronaut Installs IROSA",
+    "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T15:40:36Z",
+    "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/"
+  },
+  {
+    "id": 41038,
+    "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
+    "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […]\nThe post European Crew Launch Capability Could Require Second Ariane 6 Launch Pad appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-03T14:01:21Z",
+    "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/"
+  },
+  {
+    "id": 41037,
+    "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+    "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-03T07:56:43Z",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+  },
+  {
     "id": 41036,
     "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
     "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
@@ -43,50 +88,5 @@
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-02T22:06:02Z",
     "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/"
-  },
-  {
-    "id": 41031,
-    "title": "Latitude advances Zephyr second stage from factory to test stand",
-    "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the…\nThe post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-02T21:48:23Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/"
-  },
-  {
-    "id": 41029,
-    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-    "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.   The evening began with remarks from […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T20:22:56Z",
-    "url": "https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
-  },
-  {
-    "id": 41030,
-    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-    "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.   The evening began with remarks from […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T20:22:56Z",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
-  },
-  {
-    "id": 41028,
-    "title": "Approach Above Africa",
-    "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T18:18:09Z",
-    "url": "https://www.nasa.gov/image-article/approach-above-africa/"
-  },
-  {
-    "id": 41027,
-    "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-    "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/10/1-closeup-of-teghaza-001-mars-meteorite.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-02T17:55:37Z",
-    "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
   }
 ]

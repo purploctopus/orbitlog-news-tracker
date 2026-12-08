@@ -1,5 +1,50 @@
 [
   {
+    "id": 41091,
+    "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+    "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity’s team recently came across shiny […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-08T16:58:13Z",
+    "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
+  },
+  {
+    "id": 41090,
+    "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+    "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […]\nThe post Craft Prospect builds the foundations of Smart, Secure, Space appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/White-CPL-Logo-2000-x-2000-px.png?fit=1024%2C1024&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-08T16:09:19Z",
+    "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/"
+  },
+  {
+    "id": 41088,
+    "title": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
+    "summary": "ArianeGroup has confirmed that it requested a meeting with French lawmaker Arnaud Saint-Martin, whose political party, La France Insoumise (LFI), has proposed bringing the company under state control. French news outlet BFM Business first reported on the planned meeting on 1 December, noting that Saint-Martin, who oversees the development of LFI’s space policy, was due […]\nThe post ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Meets-With-French-Lawmaker-Pushing-for-its-Nationalisation.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-08T15:31:30Z",
+    "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/"
+  },
+  {
+    "id": 41087,
+    "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+    "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-08T08:16:43Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
+  },
+  {
+    "id": 41089,
+    "title": "Flooding Along the Saint Johns River",
+    "summary": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-08T05:00:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/"
+  },
+  {
     "id": 41086,
     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
     "summary": "On Aug. 31, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…\nThe post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com.",
@@ -43,50 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-07T20:37:09Z",
     "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
-  },
-  {
-    "id": 41076,
-    "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-    "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-07T20:36:30Z",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
-  },
-  {
-    "id": 41077,
-    "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-    "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-07T20:36:13Z",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
-  },
-  {
-    "id": 41078,
-    "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-    "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-07T20:34:40Z",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
-  },
-  {
-    "id": 41079,
-    "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-    "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8W9PMW9TZHR30WK044XPPQ3.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-07T20:32:40Z",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
-  },
-  {
-    "id": 41080,
-    "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-    "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/beta-carinae/4932fa03-92ec-4e1f-89ed-a48a3c7ceb8e.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-07T20:31:28Z",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
   }
 ]

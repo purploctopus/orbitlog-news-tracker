@@ -1,5 +1,50 @@
 [
   {
+    "id": 41070,
+    "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+    "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb-21.jpeg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-07T15:08:07Z",
+    "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/"
+  },
+  {
+    "id": 41069,
+    "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
+    "summary": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the International Space Station (ISS). In a 7 December social media post, Vautrin announced that she had presented Adenot with the decoration during a […]\nThe post ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Astronaut-Sophie-Adenot-Awarded-French-Gold-Medal-for-National-Defence.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-07T14:52:28Z",
+    "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/"
+  },
+  {
+    "id": 41068,
+    "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+    "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-07T13:20:40Z",
+    "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+  },
+  {
+    "id": 41067,
+    "title": "APOD: 2026 December 7 – Deep Andromeda",
+    "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-07T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
+  },
+  {
+    "id": 41066,
+    "title": "A Greener Anatahan",
+    "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-07T05:00:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/"
+  },
+  {
     "id": 41065,
     "title": "What’s Happening in Space Policy December 6-12, 2026",
     "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 6-12, 2026 and any insight we can offer about them. The House and Senate are in session […]",
@@ -43,50 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-05T06:00:50Z",
     "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/"
-  },
-  {
-    "id": 41060,
-    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-    "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-05T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
-  },
-  {
-    "id": 41072,
-    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-    "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-05T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/"
-  },
-  {
-    "id": 41059,
-    "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-    "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at…\nThe post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-05T04:50:41Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/"
-  },
-  {
-    "id": 41058,
-    "title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
-    "summary": "A new report from the National Academies of Sciences, Engineering, and Medicine calls on NASA’s Goddard Space Flight Center to focus on restoring trust after the past two years of […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/goddard-rpt-slide-300x151.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-05T03:05:15Z",
-    "url": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/"
-  },
-  {
-    "id": 41057,
-    "title": "Sols 5091-5096: The Little Camera That Could",
-    "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-05T00:20:06Z",
-    "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
   }
 ]
