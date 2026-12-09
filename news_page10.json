@@ -1,5 +1,68 @@
 [
   {
+    "id": 41027,
+    "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+    "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/10/1-closeup-of-teghaza-001-mars-meteorite.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T17:55:37Z",
+    "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
+  },
+  {
+    "id": 41026,
+    "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+    "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
+    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T17:04:56Z",
+    "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
+  },
+  {
+    "id": 41025,
+    "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
+    "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […]\nThe post Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Portugal-Moves-Ahead-With-Plans-for-Second-Launch-Site-on-Santa-Maria.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-02T15:39:52Z",
+    "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/"
+  },
+  {
+    "id": 41024,
+    "title": "Basalt Space: Why we’re here.",
+    "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […]\nThe post Basalt Space: Why we’re here. appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/Basalt_Symbol_Logo_White.png?fit=500%2C597&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-02T14:00:00Z",
+    "url": "https://spacenews.com/basalt-space-why-were-here/"
+  },
+  {
+    "id": 41023,
+    "title": "BepiColumbo Orbits Mercury Despite Curtailed Insertion Burn",
+    "summary": "BepiColumbo is now the second ever spacecraft to enter orbit of Mercury after NASA's MESSENGER mission in 2011.",
+    "imageUrl": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/bepicolombo-mercury-orbit-insertion-010-scaled.jpg",
+    "newsSite": "Space Scout",
+    "publishedAt": "2026-12-02T13:47:29Z",
+    "url": "https://www.spacescout.info/2026/12/bepicolumbo-orbits-mercury-despite-curtailed-insertion-burn/"
+  },
+  {
+    "id": 41021,
+    "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+    "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Abell35.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/"
+  },
+  {
+    "id": 41022,
+    "title": "Shades of Autumn and Winter in Japan",
+    "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-02T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
+  },
+  {
     "id": 41020,
     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […]\nThe post Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit appeared first on SpaceNews.",
@@ -25,68 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-01T17:00:05Z",
     "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
-  },
-  {
-    "id": 41017,
-    "title": "Hubble Spots Sea of Stars",
-    "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-01T16:13:32Z",
-    "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
-  },
-  {
-    "id": 41015,
-    "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-    "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261130-Spectrum-Super-Heavy.png",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-01T15:47:48Z",
-    "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/"
-  },
-  {
-    "id": 41016,
-    "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-    "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […]\nThe post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/osom-logo-square.png?fit=1024%2C1024&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-01T15:45:53Z",
-    "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/"
-  },
-  {
-    "id": 41014,
-    "title": "Starship V3 build and test timelines point toward rapid cadence",
-    "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is…\r\nThe post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-01T15:44:49Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
-  },
-  {
-    "id": 41013,
-    "title": "Swedish MPs Want to Send Astronaut to the Moon by 2036",
-    "summary": "Six members of Sweden’s Liberal Party have submitted a motion to the country’s parliament calling for the adoption of a national objective to send a Swedish astronaut to the Moon by 2036. The motion, submitted on 27 November, is part of a broader proposal that includes six motions aimed at strengthening Sweden’s position in the […]\nThe post Swedish MPs Want to Send Astronaut to the Moon by 2036 appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Swedish-MPs-Want-to-Send-Astronaut-to-the-Moon-by-2036.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-01T13:22:30Z",
-    "url": "https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/"
-  },
-  {
-    "id": 41012,
-    "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-    "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […]\nThe post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-01T11:00:00Z",
-    "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/"
-  },
-  {
-    "id": 41010,
-    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-    "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-01T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
   }
 ]

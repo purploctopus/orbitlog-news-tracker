@@ -1,5 +1,68 @@
 [
   {
+    "id": 41117,
+    "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+    "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/excite/2026/blog-posts/HRK01034.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T15:37:07Z",
+    "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
+  },
+  {
+    "id": 41116,
+    "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+    "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-09T14:03:21Z",
+    "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/"
+  },
+  {
+    "id": 41115,
+    "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+    "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […]\nThe post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/AnySignal-Logo-Square-SpaceNews_1.png?fit=1024%2C1024&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-09T14:00:00Z",
+    "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/"
+  },
+  {
+    "id": 41114,
+    "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+    "summary": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to the Italian Companies and Exchange Commission (CONSOB). The submission came on […]\nThe post ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ICEYE-Moves-Forward-with-Avio-Takeover-Bid-Submitting-Key-Regulatory-Filing.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-09T07:16:54Z",
+    "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"
+  },
+  {
+    "id": 41113,
+    "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+    "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
+    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+  },
+  {
+    "id": 41112,
+    "title": "Hunting for Hidden Fires in the Amazon",
+    "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
+  },
+  {
+    "id": 41111,
+    "title": "House and Senate Committees Release New NASA Authorization Bill",
+    "summary": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the Artemis program to […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2025/03/Ted-Cruz-March-2025-252x300.png",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-09T04:31:48Z",
+    "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/"
+  },
+  {
     "id": 41110,
     "title": "HASC Releases Final FY2027 NDAA",
     "summary": "The House Armed Services Committee released the final version of the FY2027 National Defense Authorization Act (NDAA) today. The 4,110 page bill includes other legislation, but in terms of funding […]",
@@ -25,68 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-12-08T23:12:05Z",
     "url": "https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/"
-  },
-  {
-    "id": 41107,
-    "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-    "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…\nThe post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-08-22-10-20-908.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-08T22:30:22Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/"
-  },
-  {
-    "id": 41105,
-    "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-    "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-08T22:09:10Z",
-    "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
-  },
-  {
-    "id": 41106,
-    "title": "December 2026 Satellite Puzzler",
-    "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-08T22:08:54Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/"
-  },
-  {
-    "id": 41104,
-    "title": "NASA Selects First Vendors for Space Weather Constellation",
-    "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-08T21:00:31Z",
-    "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
-  },
-  {
-    "id": 41103,
-    "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-    "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…\nThe post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776.jpeg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-08T19:55:38Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/"
-  },
-  {
-    "id": 41093,
-    "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-08T18:04:11Z",
-    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
-  },
-  {
-    "id": 41094,
-    "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-    "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-08T18:00:51Z",
-    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
   }
 ]
