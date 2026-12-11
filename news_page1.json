@@ -1,92 +1,92 @@
 [
   {
-    "id": 41160,
-    "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-    "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg",
+    "id": 41402,
+    "title": "Basic Object Motion",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-10T22:55:00Z",
-    "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
+    "publishedAt": "2026-12-11T17:05:34Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
   },
   {
-    "id": 41159,
-    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-    "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
+    "id": 41403,
+    "title": "Motion of Free Falling Object",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-10T16:30:00Z",
-    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+    "publishedAt": "2026-12-11T17:04:57Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
   },
   {
-    "id": 41158,
-    "title": "Replica Spacesuit at Embassy of Italy",
-    "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
+    "id": 41404,
+    "title": "Free Fall without Air Resistance",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-10T16:12:40Z",
-    "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+    "publishedAt": "2026-12-11T17:04:40Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
   },
   {
-    "id": 41142,
-    "title": "Space Force targets budget and procurement rules in next phase of reforms",
-    "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress.\nThe post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/261208-F-AT849-5349-scaled.jpg?fit=1024%2C681&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-10T15:36:06Z",
-    "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
-  },
-  {
-    "id": 41141,
-    "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
-    "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August announcement, ESA confirmed that it had signed the contract with […]\r\nThe post ESA Awards MaiaSpace Launcher Challenge Contract Months After Others appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-10T15:25:45Z",
-    "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/"
-  },
-  {
-    "id": 41140,
-    "title": "A new test for Space Force acquisition",
-    "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […]\nThe post A new test for Space Force acquisition appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-hernandez-baquero-scaled.jpg?fit=1024%2C768&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-10T15:03:03Z",
-    "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/"
-  },
-  {
-    "id": 41139,
-    "title": "Two years after a near-death experience, Relativity Space is roaring back to life",
-    "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00.png",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-10T15:00:00Z",
-    "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
-  },
-  {
-    "id": 41138,
-    "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-    "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.  The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg",
+    "id": 41405,
+    "title": "Falling Object with Air Resistance",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-10T14:40:16Z",
-    "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/"
+    "publishedAt": "2026-12-11T17:04:24Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
   },
   {
-    "id": 41143,
-    "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-    "summary": "From the ESA Blogs.",
-    "imageUrl": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp",
-    "newsSite": "ESA",
-    "publishedAt": "2026-12-10T09:40:00Z",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+    "id": 41406,
+    "title": "Aircraft Motion – Newton’s first law",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:03:30Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/"
   },
   {
-    "id": 41137,
-    "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
-    "summary": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December, ESA published a summary of the preliminary […]\r\nThe post ESA to Redesign Space Rider Recovery System Following Failed Drop Test appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redesign-Space-Rider-Recovery-System-Following-Failed-Drop-Test.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-10T06:00:28Z",
-    "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/"
+    "id": 41407,
+    "title": "Aircraft Translations",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:03:11Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/"
+  },
+  {
+    "id": 41408,
+    "title": "Airplane Parts and Function",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:02:03Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/"
+  },
+  {
+    "id": 41409,
+    "title": "Fuselage",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:01:46Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/"
+  },
+  {
+    "id": 41410,
+    "title": "Winglets",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Induced drag […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/05/airplane-parts-winglets.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:01:11Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/"
+  },
+  {
+    "id": 41411,
+    "title": "Ailerons",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as the right aileron is deflected upward, the left is deflected downward, and vice versa. This slide shows what happens when the pilot […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/05/ailerons.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:00:31Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/"
   }
 ]

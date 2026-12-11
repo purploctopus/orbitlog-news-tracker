@@ -1,92 +1,92 @@
 [
   {
-    "id": 41107,
-    "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-    "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…\r\nThe post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-08-22-10-20-908.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-08T22:30:22Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/"
-  },
-  {
-    "id": 41105,
-    "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-    "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
+    "id": 41362,
+    "title": "Jet Engine Interactive Simulator",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Jet Engine Interactive Simulator With this simulation you can investigate how a jet (or turbine) engine produces thrust by interactively changing the values of different engine parameters. General Instructions This program is designed to be interactive, so you have to work with the program. There are several different types of widgets that you use […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2013/06/engine_large-1.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-08T22:09:10Z",
-    "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+    "publishedAt": "2026-12-11T16:29:29Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/jet-engine-interactive/"
   },
   {
-    "id": 41106,
-    "title": "December 2026 Satellite Puzzler",
-    "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg",
+    "id": 41363,
+    "title": "Wind Tunnel Wing Test Interactive",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Wing Test Interactive With this simulation you can investigate the design of a wind tunnel model by changing the geometry of a representative wing model. General Instructions This program is designed to be interactive, so you have to work with the program. There are a variety of choices which […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/jet-engine-interactive-simulator.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-08T22:08:54Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/"
+    "publishedAt": "2026-12-11T16:27:33Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-wing-test-interactive/"
   },
   {
-    "id": 41104,
-    "title": "NASA Selects First Vendors for Space Weather Constellation",
-    "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+    "id": 41364,
+    "title": "Propeller Propulsion",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Propeller Propulsion Figure 1 showcases the use of propellers on the P-51 Mustang, a World War II-era fighter-bomber that gained a reputation as an incredibly effective aircraft in combat. An internal combustion engine powers the propeller that moves the Mustang through the air, although later aircraft would use jet engines to […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2023/03/329442main_E55-2078_full.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-08T21:00:31Z",
-    "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+    "publishedAt": "2026-12-11T16:24:53Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-propulsion/"
   },
   {
-    "id": 41103,
-    "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-    "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…\r\nThe post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776.jpeg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-08T19:55:38Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/"
-  },
-  {
-    "id": 41093,
-    "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png",
+    "id": 41365,
+    "title": "General Thrust Equation",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS General Thrust Equation How is Thrust Generated? Thrust is a mechanical force which is generated through the reaction of accelerating a mass of gas, as explained by Newton’s third law of motion. A gas or working fluid is accelerated to the rear and the engine and rocket are accelerated in the opposite direction. To accelerate the gas, we need […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-general-thrust-equation.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-08T18:04:11Z",
-    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
+    "publishedAt": "2026-12-11T16:24:02Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/"
   },
   {
-    "id": 41094,
-    "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-    "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
+    "id": 41366,
+    "title": "Turbofan Thrust",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Thrust A turbofan engine is the most modern variation of the basic gas turbine engine. As with other gas turbines, there is a core engine, whose parts and operation are discussed on a separate page. In the turbofan engine, the core engine is surrounded by a fan in the front […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbfan-600x453-1.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-08T18:00:51Z",
-    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+    "publishedAt": "2026-12-11T16:23:25Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust/"
   },
   {
-    "id": 41095,
-    "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png",
+    "id": 41367,
+    "title": "Turboprop Thrust",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turboprop Thrust There are two main parts to a turboprop propulsion system, the core engine and the propeller. The core is very similar to a basic turbojet having a compressor, burner, and turbine. However, at the exit of the main turbine the hot exhaust gas is passed through an additional turbine, […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turboprob-600x452-1.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-08T17:50:34Z",
-    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/"
+    "publishedAt": "2026-12-11T16:23:10Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turboprop-thrust/"
   },
   {
-    "id": 41096,
-    "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-    "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg",
+    "id": 41368,
+    "title": "Types of Gas Turbines",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Types of Gas Turbines To move an airplane through the air, we have to use some kind of propulsion system to generate thrust. The most widely used form of propulsion system for modern aircraft is the gas turbine engine. Turbine engines come in a variety of forms. Engine Types This page […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbine-types-e1751399394700-600x380-1.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-08T17:49:50Z",
-    "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/"
+    "publishedAt": "2026-12-11T16:21:42Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-gas-turbines/"
   },
   {
-    "id": 41097,
-    "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-    "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26831/PIA26831.png",
+    "id": 41369,
+    "title": "Turbojet Engine",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbojet Engine Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and simplest type of gas turbine is the turbojet. How does a turbojet work? Engine Parts On this page we show a computer animation of a turbojet engine. The […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbojet-engine-flow.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-08T17:49:08Z",
-    "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/"
+    "publishedAt": "2026-12-11T16:21:27Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-engine/"
+  },
+  {
+    "id": 41370,
+    "title": "Afterburning Turbojet Engine",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Afterburning Turbojet Engine To move an airplane through the air, thrust is generated by some kind of propulsion system. Most modern fighter aircraft employ an afterburner on either a low bypass turbofan or a turbojet. On this page we will discuss some of the fundamentals of an afterburning turbojet. Engine Parts […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbojet-engine-flow.gif",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:21:12Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/afterburning-turbojet-engine/"
+  },
+  {
+    "id": 41371,
+    "title": "Turbofan Engine",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Engine To move an airplane through the air, thrust is generated by some kind of propulsion system. Most modern airliners use turbofan engines because of their high thrust and good fuel efficiency. On this page, we will discuss some of the fundamentals of turbofan engines. Engine Parts A turbofan engine […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbofan-engine-flow.gif",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:20:55Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-engine/"
   }
 ]
