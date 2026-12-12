@@ -1,5 +1,68 @@
 [
   {
+    "id": 41405,
+    "title": "Falling Object with Air Resistance",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:04:24Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
+  },
+  {
+    "id": 41406,
+    "title": "Aircraft Motion – Newton’s first law",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:03:30Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/"
+  },
+  {
+    "id": 41407,
+    "title": "Aircraft Translations",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:03:11Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/"
+  },
+  {
+    "id": 41408,
+    "title": "Airplane Parts and Function",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:02:03Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/"
+  },
+  {
+    "id": 41409,
+    "title": "Fuselage",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:01:46Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/"
+  },
+  {
+    "id": 41410,
+    "title": "Winglets",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Induced drag […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/05/airplane-parts-winglets.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:01:11Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/"
+  },
+  {
+    "id": 41411,
+    "title": "Ailerons",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as the right aileron is deflected upward, the left is deflected downward, and vice versa. This slide shows what happens when the pilot […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/05/ailerons.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T17:00:31Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/"
+  },
+  {
     "id": 41392,
     "title": "What is Weight?",
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS What is Weight? Weight Weight is the force generated by the gravitational attraction of the earth on the airplane. We are more familiar with weight than with the other forces acting on an airplane, because each of us have our own weight which we can measure every morning on the bathroom scale. We know when one […]",
@@ -25,68 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-11T16:58:52Z",
     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-drag/"
-  },
-  {
-    "id": 41395,
-    "title": "What is Thrust",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Thrust Thrust is the force which moves an aircraft through the air. Thrust is used to overcome the drag of an airplane, and to overcome the weight of a rocket. Thrust is generated by the engines of the aircraft through some kind of propulsion system. Thrust is a mechanical force, so […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-thrust.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:58:36Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-thrust/"
-  },
-  {
-    "id": 41396,
-    "title": "Lift to Drag Ratio",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Lift to Drag Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. Forces are vector quantities having both a magnitude and a direction. The motion of the aircraft through the air depends on the relative magnitude and direction of the various forces. The weight of an airplane is determined […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/lift-to-drag-ratio.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:58:19Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio/"
-  },
-  {
-    "id": 41397,
-    "title": "Trimmed Aircraft",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Trimmed Aircraft Lift As described on the forces slide, the aircraft lift is the sum of the lift of all of the parts of the airplane and acts through the aircraft center of pressure. Each part of the aircraft has its own lift component and its own center of pressure. The major part of the lift comes from […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/trim.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:57:12Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/"
-  },
-  {
-    "id": 41398,
-    "title": "Momentum Effects",
-    "summary": "Momentum Effects Lift Lift is created by deflecting a flow of air, and drag is generated on a body in a wide variety of ways. From Newton’s second law of motion, the aerodynamic force F on the body is directly related to the change in momentum of the fluid with time t. The fluid momentum is equal to the mass m times the velocity V of the fluid. \\[\\LARGE F […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/momntm.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:56:57Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/momentum-effects/"
-  },
-  {
-    "id": 41399,
-    "title": "Thrust Equation",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Thrust Equation Thrust Thrust is the force which moves an aircraft through the air. Thrust is used to overcome the drag of an airplane, and to overcome the weight of a rocket. Thrust is generated by the engines of the aircraft through some kind of propulsion system. How is Thrust Generated? Thrust is a mechanical force which is generated through […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/thrsteq.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:56:12Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-equation/"
-  },
-  {
-    "id": 41400,
-    "title": "Determining Aircraft Weight",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Determining Aircraft Weight Weight Weight is the force generated by the gravitational attraction of the earth on the airplane. Each part of the aircraft has a unique weight and mass, and for some problems it is important to know the distribution. But for total aircraft maneuvering, we only need to be concerned with the total weight […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/02/weight2.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:55:56Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/determining-aircraft-weight/"
-  },
-  {
-    "id": 41401,
-    "title": "Aircraft Center of Gravity",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Center of Gravity Aerodynamic Control Surfaces An airplane in flight can be maneuvered by the pilot using the aerodynamic control surfaces; the elevator, rudder, or ailerons. As the control surfaces change the amount of force that each surface generates, the aircraft rotates about a point called the center of gravity. The center of gravity is the average location of the weight of […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/02/aircraft-center-of-gravity.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:55:29Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-center-of-gravity/"
   }
 ]

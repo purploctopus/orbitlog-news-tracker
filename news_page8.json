@@ -1,5 +1,68 @@
 [
   {
+    "id": 41345,
+    "title": "Thrust-to-Weight Ratio",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Thrust to Weight Ratio Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. Forces are vector quantities having both a magnitude and a direction. The motion of the aircraft through the air depends on the relative magnitude and direction of the various forces. The weight of an airplane is determined by the size and […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/05/thrust-weight-ratio.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:06:53Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio/"
+  },
+  {
+    "id": 41346,
+    "title": "Forces in a Climb",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Forces in a Climb Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft. For an aircraft in cruise, the four forces are balanced, and the aircraft moves at a […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/climb.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:06:33Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/"
+  },
+  {
+    "id": 41347,
+    "title": "Airplane Cruise – Balanced Forces",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Cruise – Balanced Forces Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. A force is a vector quantity which means that it has both a magnitude (size) and a direction associated with it. If the size and direction of the forces acting on an […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/cruise.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:06:17Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise/"
+  },
+  {
+    "id": 41348,
+    "title": "Range-Constant Velocity",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Range-Constant Velocity Speed As discussed on the airplane cruise slide, an airplane can maintain a constant speed and level flight, in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed as described […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/range-600x380-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:05:45Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/"
+  },
+  {
+    "id": 41349,
+    "title": "Maximum Flight Time",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Maximum Flight Time Aircraft Range An airplane can cruise at a constant speed and level flight in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed, as described by Newton’s first law of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/ftime-600x382-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:05:27Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/"
+  },
+  {
+    "id": 41350,
+    "title": "Range Summary",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Range Summary Cruise Conditions of an Aircraft’s Range Let’s summarize the information necessary to do a preliminary calculation of an aircraft’s range under cruise conditions. We are taking a very simple view of aircraft range for academic purposes. In reality, calculating the range is a complex problem because of the large […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/sumran-600x380-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:05:10Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-summary/"
+  },
+  {
+    "id": 41351,
+    "title": "Internal Combustion Engine",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Internal Combustion Engine Combustion Engines For the forty years following the first flight of the Wright brothers, airplanes used internal combustion engines to turn propellers to generate thrust. Today, most general aviation or private airplanes are still powered by propellers and internal combustion engines, much like your automobile engine. On this page we will discuss the fundamentals of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/eng2-1.gif",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T16:04:49Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-combustion-engine/"
+  },
+  {
     "id": 41332,
     "title": "Propeller Analysis",
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Propeller Analysis Most general aviation or private airplanes are powered by internal combustion engines which turn propellers to generate thrust. The details of how a propeller generates thrust is very complex, but we can still learn a few of the fundamentals using the simplified momentum theory presented here. Propeller Propulsion System […]",
@@ -25,68 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-11T15:58:02Z",
     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/interactive-nozzle/"
-  },
-  {
-    "id": 41335,
-    "title": "Let’s Be Specific!",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Let’s Be Specific! Specific Labels In the study of propulsion systems, we often encounter the term “specific” (specific fuel consumption, specific thrust, specific impulse, etc.). Specific is a scientific term meaning “divided by weight or mass.” You have probably encountered other “specific” terms in physics and chemistry. The specific volume of a gas is the […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/spec.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:57:10Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lets-be-specific/"
-  },
-  {
-    "id": 41336,
-    "title": "Functions",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Functions What Is a Function? A function is a mathematical object that uniquely relates the value of one variable to the value of another variable in the problem. Schematically, we can think of a function as a “processor” that takes in one (or more) input variables and produces an output variable. […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/function.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:56:50Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/functions/"
-  },
-  {
-    "id": 41337,
-    "title": "Area",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Area Figure 1 shows the shapes for a variety of wings and rocket fins as viewed from the side while looking onto the fin. This view is called a planform of the wing or fin. You can see that wings come in many different planforms: rectangular, triangular, trapezoidal, or even elliptical. To determine […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/area.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:56:34Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/area/"
-  },
-  {
-    "id": 41338,
-    "title": "Volume",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Volume One can calculate the weight of any object by multiplying the density of the material by the volume of the object. The volume of an object is the three-dimensional space that is occupied by the object and we are taught formulas for computing the volume of some simple three-dimensional objects in middle school. On Figure 1, […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/volume.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:56:18Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/volume/"
-  },
-  {
-    "id": 41339,
-    "title": "Scalars and Vectors",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Scalars and Vectors To better understand the science of propulsion it is necessary to use some mathematical ideas from vector analysis. Most people are introduced to vectors in high school or college, but for the elementary and middle school students, or the mathematically challenged: DON’T PANIC! There are many complex parts to […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/vectors.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:56:01Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/scalars-and-vectors/"
-  },
-  {
-    "id": 41340,
-    "title": "Comparing Two Vectors",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Comparing Two Vectors Math and science were invented by humans to describe and understand the world around us. We observe that there are some quantities and processes in our world that depend on the direction in which they occur, and there are some quantities that do not depend on direction. Mathematicians and scientists […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/vectcomp.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:55:17Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/comparing-vectors/"
-  },
-  {
-    "id": 41341,
-    "title": "Vector Components",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Vector Components Math and science were invented by humans to describe and understand the world around us. We observe that there are some quantities and processes in our world that depend on the direction in which they occur, and there are some quantities that do not depend on direction. Mathematicians and scientists call […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/vectpart.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:55:01Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vector-components/"
   }
 ]

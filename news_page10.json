@@ -1,5 +1,68 @@
 [
   {
+    "id": 41321,
+    "title": "Engine Parameter Interactive",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Engine Parameter Interactive General Instructions This program is designed to be interactive. There are several different types of widgets that you use to work with the program. Screen The program screen is divided into four main parts: Engine Design Process You can choose from four different types of engines: a simple […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2020/09/acousticdampeninglarge.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:48:29Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-parameter-interactive/"
+  },
+  {
+    "id": 41322,
+    "title": "Ramjet Propulsion",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet Propulsion Working Fluid Is the Surrounding Air Shown above is a picture of an X-15 rocket-powered airplane with a ramjet slung underneath its body. In this propulsion system, a rocket is used to bring the ramjet up to speed before it produces thrust. Because the ramjet uses external air for […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2023/03/343293main_EC68-1889_full.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:48:13Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-propulsion/"
+  },
+  {
+    "id": 41323,
+    "title": "Scramjet Propulsion",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Scramjet Propulsion Working Fluid Is the Surrounding Air Shown above is an artist drawing of the X-43A scramjet-powered aircraft. This aircraft is un-manned and launched from a B-52 on the nose of a Pegasus rocket. The rocket powers the X-43 to near Mach 7 where the X-43 separates from the rocket […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2023/03/357509main_ED98-44824-1_full.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:47:55Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/scramjet-propulsion/"
+  },
+  {
+    "id": 41324,
+    "title": "Ramjet/Scramjet Thrust",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet/Scramjet Thrust Ramjets and Scramjets A ramjet engine provides a simple, light propulsion system for high-speed flight. Likewise, the supersonic combustion ramjet, or scramjet, provides high thrust and low weight for hypersonic flight speeds. Unlike a turbojet engine, ramjets and scramjets have no moving parts, only an inlet, a combustor that consists of a fuel injector and a flame holder, and […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/ramth-600x381-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:47:39Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-scramjet/"
+  },
+  {
+    "id": 41325,
+    "title": "Rocket Propulsion",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Propulsion Working Fluid is Hot Rocket Exhaust On this page, we show a picture of an X-15 rocket-powered airplane at the upper left and a picture of a rocket engine test at the lower right. For the picture at the right, we only see the outside of the rocket nozzle, […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2024/09/x-15-first-powered-flight-14-under-power-naa.jpeg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:47:22Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-propulsion/"
+  },
+  {
+    "id": 41326,
+    "title": "Gas Turbine Propulsion",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Gas Turbine Propulsion Working Fluid is the Surrounding Air Turbine engines come in a wide variety of shapes and sizes because of the many different aircraft missions. All gas turbine engines have some parts in common, however. On the slide, we see pictures of four different aircraft equipped with gas turbine […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/gas-turbine-images.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:46:57Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbine-propulsion/"
+  },
+  {
+    "id": 41327,
+    "title": "Turbojet Thrust",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbojet Thrust Turbojet Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and simplest type of gas turbine is the turbojet. How does a turbojet work? On this page, we show a schematic drawing of a turbojet engine. The parts of the engine are described […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbth-600x380-2.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:46:40Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-thrust/"
+  },
+  {
     "id": 41328,
     "title": "Ramjet Parts",
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet Parts Ramjet Engine For high supersonic or hypersonic flight, the ideal propulsion system is a ramjet. A ramjet uses the forward speed of the aircraft to compress the incoming air and, therefore, has fewer moving parts than a turbine engine. On Figure 1, we show a computer drawing of a […]",
@@ -25,68 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-11T15:36:16Z",
     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/real-gas-effects/"
-  },
-  {
-    "id": 41314,
-    "title": "Specific Heat Capacity – Calorically Imperfect Gas",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Specific Heat Capacity – Calorically Imperfect Gas Thermodynamics is a branch of physics which deals with the energy and work of a system. It deals only with the large scale response of a system which we can observe and measure in experiments. In aerodynamics, we are most interested in thermodynamics for the role […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/realspec.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:36:02Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/calorically-imperf/"
-  },
-  {
-    "id": 41315,
-    "title": "Stagnation Temperature",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Stagnation Temperature As an object moves through a gas, the gas molecules near the object are disturbed and move around the object. Aerodynamic forces are generated between the gas and the object and the magnitude of these forces depend on many factors associated with the object and the gas. The speed of the object relative […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/stagtmp.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:35:46Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/stagnation-temperature/"
-  },
-  {
-    "id": 41316,
-    "title": "Conservation of Mass",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Solid Mechanics The conservation of mass is a fundamental concept of physics along with the conservation of energy and the conservation of momentum. Within some problem domain, the amount of mass remains constant–mass is neither created nor destroyed. This seems quite obvious, as long as we are not talking about black […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-095938.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:33:55Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-mass/"
-  },
-  {
-    "id": 41317,
-    "title": "Conservation of Momentum",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Momentum The conservation of momentum is a fundamental concept of physics along with the conservation of energy and the conservation of mass. Momentum is defined to be the mass of an object multiplied by its velocity. The conservation of momentum states that, within some problem domain, the amount of […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-104032.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:33:39Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-momentum/"
-  },
-  {
-    "id": 41318,
-    "title": "Conservation of Energy",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Energy The conservation of energy is a fundamental concept of physics along with the conservation of mass and the conservation of momentum. Within some problem domain, the amount of energy remains constant, and energy is neither created nor destroyed. Energy can be converted from one form to another (potential […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-113504.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:33:22Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-energy/"
-  },
-  {
-    "id": 41319,
-    "title": "Navier-Stokes Equations",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Navier-Stokes Equation 3D Form of Navier-Stokes Equation On this slide, we show the three-dimensional unsteady form of the Navier-Stokes Equations. These equations describe how the velocity, pressure, temperature, and density of a moving fluid are related. In the early 1800’s, the equations were derived independently by G.G. Stokes in England and M. Navier in France. The […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-140851.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:30:54Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equations/"
-  },
-  {
-    "id": 41303,
-    "title": "Doppler Effect",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As any object moves through the air, the air near the object is disturbed. The disturbances are transmitted through the air at a distinct speed called the speed of sound. Sound is a sensation created in the human brain in response to small pressure fluctuations in the air. Sound […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-104750.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:29:54Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/"
   }
 ]

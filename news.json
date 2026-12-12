@@ -1,5 +1,68 @@
 [
   {
+    "id": 41418,
+    "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
+    "summary": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that ArianeGroup and SSC Space would make a go/no-go decision before the end of November, ahead of the winter shutdown at the […]\nThe post ESA Confirms First Themis Flight Test Will Not Take Place in 2026 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-12T06:00:24Z",
+    "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/"
+  },
+  {
+    "id": 41417,
+    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+    "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-12T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+  },
+  {
+    "id": 41416,
+    "title": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
+    "summary": "Tonight the Senate approved the House-passed Continuing Resolution (CR) to fund the government through March 19, 2027. The bill was held up most of the day by Sen. Rick Scott […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-12T03:58:54Z",
+    "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
+  },
+  {
+    "id": 41415,
+    "title": "What comes next for the Space Development Agency",
+    "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […]\nThe post What comes next for the Space Development Agency appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-12T01:10:18Z",
+    "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
+  },
+  {
+    "id": 41414,
+    "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
+    "summary": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agency) astronaut Jeremy Hansen. But the astronauts were […]",
+    "imageUrl": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T21:39:41Z",
+    "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"
+  },
+  {
+    "id": 41413,
+    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+    "summary": "Voyager 1 is now more than one light-day from Earth.",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-11T20:07:30Z",
+    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+  },
+  {
+    "id": 41412,
+    "title": "Historical Wind Tunnel Gallery",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T19:22:28Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
+  },
+  {
     "id": 41402,
     "title": "Basic Object Motion",
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
@@ -25,68 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-11T17:04:40Z",
     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
-  },
-  {
-    "id": 41405,
-    "title": "Falling Object with Air Resistance",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T17:04:24Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
-  },
-  {
-    "id": 41406,
-    "title": "Aircraft Motion – Newton’s first law",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T17:03:30Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/"
-  },
-  {
-    "id": 41407,
-    "title": "Aircraft Translations",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T17:03:11Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/"
-  },
-  {
-    "id": 41408,
-    "title": "Airplane Parts and Function",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T17:02:03Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/"
-  },
-  {
-    "id": 41409,
-    "title": "Fuselage",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T17:01:46Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/"
-  },
-  {
-    "id": 41410,
-    "title": "Winglets",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Induced drag […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/05/airplane-parts-winglets.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T17:01:11Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/"
-  },
-  {
-    "id": 41411,
-    "title": "Ailerons",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as the right aileron is deflected upward, the left is deflected downward, and vice versa. This slide shows what happens when the pilot […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/05/ailerons.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T17:00:31Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/"
   }
 ]
