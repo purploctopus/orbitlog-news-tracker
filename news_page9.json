@@ -1,92 +1,92 @@
 [
   {
-    "id": 41335,
-    "title": "Let’s Be Specific!",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Let’s Be Specific! Specific Labels In the study of propulsion systems, we often encounter the term “specific” (specific fuel consumption, specific thrust, specific impulse, etc.). Specific is a scientific term meaning “divided by weight or mass.” You have probably encountered other “specific” terms in physics and chemistry. The specific volume of a gas is the […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/spec.gif",
+    "id": 41328,
+    "title": "Ramjet Parts",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet Parts Ramjet Engine For high supersonic or hypersonic flight, the ideal propulsion system is a ramjet. A ramjet uses the forward speed of the aircraft to compress the incoming air and, therefore, has fewer moving parts than a turbine engine. On Figure 1, we show a computer drawing of a […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/rampart.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:57:10Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lets-be-specific/"
+    "publishedAt": "2026-12-11T15:46:18Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-parts/"
   },
   {
-    "id": 41336,
-    "title": "Functions",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Functions What Is a Function? A function is a mathematical object that uniquely relates the value of one variable to the value of another variable in the problem. Schematically, we can think of a function as a “processor” that takes in one (or more) input variables and produces an output variable. […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/function.gif",
+    "id": 41329,
+    "title": "Brayton Cycle",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Brayton Cycle Propulsion To move an airplane through the air, we have to use some kind of propulsion system to generate thrust. The most widely used form of propulsion system for modern aircraft is the gas turbine engine. Turbine engines come in a variety of forms, including turbojets, turbofans, and turboprops, […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/brayton-cycle-600x449-1.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:56:50Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/functions/"
+    "publishedAt": "2026-12-11T15:46:01Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/brayton-cycle/"
   },
   {
-    "id": 41337,
-    "title": "Area",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Area Figure 1 shows the shapes for a variety of wings and rocket fins as viewed from the side while looking onto the fin. This view is called a planform of the wing or fin. You can see that wings come in many different planforms: rectangular, triangular, trapezoidal, or even elliptical. To determine […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/area.gif",
+    "id": 41313,
+    "title": "Real Gas Effects",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Real Gas Effects As an object moves through a gas, the gas molecules near the object are disturbed and move around the object. Aerodynamic forces are generated between the gas and the object and the magnitude of these forces depend on many factors associated with the object and the gas. The speed of the object […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/realgas.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:56:34Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/area/"
+    "publishedAt": "2026-12-11T15:36:16Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/real-gas-effects/"
   },
   {
-    "id": 41338,
-    "title": "Volume",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Volume One can calculate the weight of any object by multiplying the density of the material by the volume of the object. The volume of an object is the three-dimensional space that is occupied by the object and we are taught formulas for computing the volume of some simple three-dimensional objects in middle school. On Figure 1, […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/volume.gif",
+    "id": 41314,
+    "title": "Specific Heat Capacity – Calorically Imperfect Gas",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Specific Heat Capacity – Calorically Imperfect Gas Thermodynamics is a branch of physics which deals with the energy and work of a system. It deals only with the large scale response of a system which we can observe and measure in experiments. In aerodynamics, we are most interested in thermodynamics for the role […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/realspec.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:56:18Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/volume/"
+    "publishedAt": "2026-12-11T15:36:02Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/calorically-imperf/"
   },
   {
-    "id": 41339,
-    "title": "Scalars and Vectors",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Scalars and Vectors To better understand the science of propulsion it is necessary to use some mathematical ideas from vector analysis. Most people are introduced to vectors in high school or college, but for the elementary and middle school students, or the mathematically challenged: DON’T PANIC! There are many complex parts to […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/vectors.jpg",
+    "id": 41315,
+    "title": "Stagnation Temperature",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Stagnation Temperature As an object moves through a gas, the gas molecules near the object are disturbed and move around the object. Aerodynamic forces are generated between the gas and the object and the magnitude of these forces depend on many factors associated with the object and the gas. The speed of the object relative […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/stagtmp.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:56:01Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/scalars-and-vectors/"
+    "publishedAt": "2026-12-11T15:35:46Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/stagnation-temperature/"
   },
   {
-    "id": 41340,
-    "title": "Comparing Two Vectors",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Comparing Two Vectors Math and science were invented by humans to describe and understand the world around us. We observe that there are some quantities and processes in our world that depend on the direction in which they occur, and there are some quantities that do not depend on direction. Mathematicians and scientists […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/vectcomp.gif",
+    "id": 41316,
+    "title": "Conservation of Mass",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Solid Mechanics The conservation of mass is a fundamental concept of physics along with the conservation of energy and the conservation of momentum. Within some problem domain, the amount of mass remains constant–mass is neither created nor destroyed. This seems quite obvious, as long as we are not talking about black […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-095938.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:55:17Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/comparing-vectors/"
+    "publishedAt": "2026-12-11T15:33:55Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-mass/"
   },
   {
-    "id": 41341,
-    "title": "Vector Components",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Vector Components Math and science were invented by humans to describe and understand the world around us. We observe that there are some quantities and processes in our world that depend on the direction in which they occur, and there are some quantities that do not depend on direction. Mathematicians and scientists call […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/vectpart.gif",
+    "id": 41317,
+    "title": "Conservation of Momentum",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Momentum The conservation of momentum is a fundamental concept of physics along with the conservation of energy and the conservation of mass. Momentum is defined to be the mass of an object multiplied by its velocity. The conservation of momentum states that, within some problem domain, the amount of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-104032.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:55:01Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vector-components/"
+    "publishedAt": "2026-12-11T15:33:39Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-momentum/"
   },
   {
-    "id": 41330,
-    "title": "Beginner’s Guide to Propulsion Activities",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Beginner’s Guide to Propulsion Activities A wide variety of aerospace activities and lesson plans have been generated by active teachers, educators, and NASA engineers and scientists. These activities are sponsored by the Aeronautics Research Mission Directorate from NASA HQ, through the Educational Programs Office at NASA Glenn. Many of the activities […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/grc-1954-c-36898.jpg",
+    "id": 41318,
+    "title": "Conservation of Energy",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Energy The conservation of energy is a fundamental concept of physics along with the conservation of mass and the conservation of momentum. Within some problem domain, the amount of energy remains constant, and energy is neither created nor destroyed. Energy can be converted from one form to another (potential […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-113504.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:51:36Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/propulsion-activities/"
+    "publishedAt": "2026-12-11T15:33:22Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-energy/"
   },
   {
-    "id": 41331,
-    "title": "PowerPoint Presentations",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS PowerPoint Presentations The Beginner’s Guide to Aeronautics (BGA) and Beginner’s Guide to Rockets (BGR) were created as web-based “textbooks.” The creation of these web sites is a research project to explore the use of the personal computer and the Internet to present educational materials to students, teachers, and lifelong learners in a more interactive way […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/aero.gif",
+    "id": 41319,
+    "title": "Navier-Stokes Equations",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Navier-Stokes Equation 3D Form of Navier-Stokes Equation On this slide, we show the three-dimensional unsteady form of the Navier-Stokes Equations. These equations describe how the velocity, pressure, temperature, and density of a moving fluid are related. In the early 1800’s, the equations were derived independently by G.G. Stokes in England and M. Navier in France. The […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-140851.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:51:21Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/powerpoint-presentations/"
+    "publishedAt": "2026-12-11T15:30:54Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equations/"
   },
   {
-    "id": 41320,
-    "title": "Hypersonic Missions",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Missions The design of any aircraft or spacecraft begins with a definition of the mission of the aircraft. Aircraft mission dictates the size of the vehicle, the materials to be used, the environment in which the aircraft must operate, and the type of propulsion system. For hypersonic aircraft, three principle missions have been […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2023/06/x-30-lg.png",
+    "id": 41303,
+    "title": "Doppler Effect",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As any object moves through the air, the air near the object is disturbed. The disturbances are transmitted through the air at a distinct speed called the speed of sound. Sound is a sensation created in the human brain in response to small pressure fluctuations in the air. Sound […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-104750.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:49:19Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-missions/"
+    "publishedAt": "2026-12-11T15:29:54Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/"
   }
 ]

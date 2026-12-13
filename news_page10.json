@@ -1,92 +1,92 @@
 [
   {
-    "id": 41321,
-    "title": "Engine Parameter Interactive",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Engine Parameter Interactive General Instructions This program is designed to be interactive. There are several different types of widgets that you use to work with the program. Screen The program screen is divided into four main parts: Engine Design Process You can choose from four different types of engines: a simple […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2020/09/acousticdampeninglarge.jpg",
+    "id": 41304,
+    "title": "Inlets",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Inlets Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All turbine engines have an inlet to bring free stream air into the engine. […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-113400.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:48:29Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-parameter-interactive/"
+    "publishedAt": "2026-12-11T15:29:38Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlets/"
   },
   {
-    "id": 41322,
-    "title": "Ramjet Propulsion",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet Propulsion Working Fluid Is the Surrounding Air Shown above is a picture of an X-15 rocket-powered airplane with a ramjet slung underneath its body. In this propulsion system, a rocket is used to bring the ramjet up to speed before it produces thrust. Because the ramjet uses external air for […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2023/03/343293main_EC68-1889_full.jpg",
+    "id": 41305,
+    "title": "Supersonic Nozzle",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Nozzle Nozzle Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All gas turbine engines have a nozzle to 1) produce thrust, 2) […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-114525.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:48:13Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-propulsion/"
+    "publishedAt": "2026-12-11T15:29:22Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-nozzle/"
   },
   {
-    "id": 41323,
-    "title": "Scramjet Propulsion",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Scramjet Propulsion Working Fluid Is the Surrounding Air Shown above is an artist drawing of the X-43A scramjet-powered aircraft. This aircraft is un-manned and launched from a B-52 on the nose of a Pegasus rocket. The rocket powers the X-43 to near Mach 7 where the X-43 separates from the rocket […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2023/03/357509main_ED98-44824-1_full.jpg",
+    "id": 41306,
+    "title": "Aircraft Nozzle Interactive",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Nozzle Interactive With this simulation you can investigate how an aircraft nozzle produces thrust by changing the values of different factors that affect thrust. General Instructions This simulation is designed to be interactive. There are a variety of choices that you can make regarding the problem, analysis, and display of results. You make your selections […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-104750.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:47:55Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/scramjet-propulsion/"
+    "publishedAt": "2026-12-11T15:28:57Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-nozzle-interactive/"
   },
   {
-    "id": 41324,
-    "title": "Ramjet/Scramjet Thrust",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet/Scramjet Thrust Ramjets and Scramjets A ramjet engine provides a simple, light propulsion system for high-speed flight. Likewise, the supersonic combustion ramjet, or scramjet, provides high thrust and low weight for hypersonic flight speeds. Unlike a turbojet engine, ramjets and scramjets have no moving parts, only an inlet, a combustor that consists of a fuel injector and a flame holder, and […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/ramth-600x381-1.jpg",
+    "id": 41307,
+    "title": "Sound Waves Interactive",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Sound Waves Interactive With this simulator you can investigate how sound waves travel through the air. When you become experienced with this simulator and the physical principles behind the program, you can use a sleek version which loads faster on-line and does not include these instructions. Speed of a Sound As any […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-104750.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:47:39Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-scramjet/"
+    "publishedAt": "2026-12-11T15:28:40Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/sound-waves/"
   },
   {
-    "id": 41325,
-    "title": "Rocket Propulsion",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Propulsion Working Fluid is Hot Rocket Exhaust On this page, we show a picture of an X-15 rocket-powered airplane at the upper left and a picture of a rocket engine test at the lower right. For the picture at the right, we only see the outside of the rocket nozzle, […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2024/09/x-15-first-powered-flight-14-under-power-naa.jpeg",
+    "id": 41308,
+    "title": "Low Subsonic",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because of the importance […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-134321.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:47:22Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-propulsion/"
+    "publishedAt": "2026-12-11T15:22:22Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/"
   },
   {
-    "id": 41326,
-    "title": "Gas Turbine Propulsion",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Gas Turbine Propulsion Working Fluid is the Surrounding Air Turbine engines come in a wide variety of shapes and sizes because of the many different aircraft missions. All gas turbine engines have some parts in common, however. On the slide, we see pictures of four different aircraft equipped with gas turbine […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/gas-turbine-images.jpg",
+    "id": 41309,
+    "title": "Transonic",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Transonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because of the […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-134947.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:46:57Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbine-propulsion/"
+    "publishedAt": "2026-12-11T15:22:06Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/"
   },
   {
-    "id": 41327,
-    "title": "Turbojet Thrust",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbojet Thrust Turbojet Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and simplest type of gas turbine is the turbojet. How does a turbojet work? On this page, we show a schematic drawing of a turbojet engine. The parts of the engine are described […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbth-600x380-2.jpg",
+    "id": 41310,
+    "title": "Low Supersonic",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Low Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-135729.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:46:40Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-thrust/"
+    "publishedAt": "2026-12-11T15:21:51Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/"
   },
   {
-    "id": 41328,
-    "title": "Ramjet Parts",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet Parts Ramjet Engine For high supersonic or hypersonic flight, the ideal propulsion system is a ramjet. A ramjet uses the forward speed of the aircraft to compress the incoming air and, therefore, has fewer moving parts than a turbine engine. On Figure 1, we show a computer drawing of a […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/rampart.jpg",
+    "id": 41311,
+    "title": "High Supersonic",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS High Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-140815.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:46:18Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-parts/"
+    "publishedAt": "2026-12-11T15:21:32Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/"
   },
   {
-    "id": 41329,
-    "title": "Brayton Cycle",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Brayton Cycle Propulsion To move an airplane through the air, we have to use some kind of propulsion system to generate thrust. The most widely used form of propulsion system for modern aircraft is the gas turbine engine. Turbine engines come in a variety of forms, including turbojets, turbofans, and turboprops, […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/brayton-cycle-600x449-1.gif",
+    "id": 41312,
+    "title": "Hypersonic Cruise",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Cruise Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-143318.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:46:01Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/brayton-cycle/"
+    "publishedAt": "2026-12-11T15:21:15Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/"
   },
   {
-    "id": 41313,
-    "title": "Real Gas Effects",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Real Gas Effects As an object moves through a gas, the gas molecules near the object are disturbed and move around the object. Aerodynamic forces are generated between the gas and the object and the magnitude of these forces depend on many factors associated with the object and the gas. The speed of the object […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/realgas.gif",
+    "id": 41296,
+    "title": "Mass Flow Choking",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither created nor destroyed. The mass of any object is simply the volume that the object occupies times the density of the object. For a fluid (a liquid or a gas) the […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-mass-flow-rate-equations.gif",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:36:16Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/real-gas-effects/"
+    "publishedAt": "2026-12-11T15:19:52Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/"
   }
 ]
