@@ -1,5 +1,59 @@
 [
   {
+    "id": 41315,
+    "title": "Stagnation Temperature",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Stagnation Temperature As an object moves through a gas, the gas molecules near the object are disturbed and move around the object. Aerodynamic forces are generated between the gas and the object and the magnitude of these forces depend on many factors associated with the object and the gas. The speed of the object relative […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/stagtmp.gif",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:35:46Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/stagnation-temperature/"
+  },
+  {
+    "id": 41316,
+    "title": "Conservation of Mass",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Solid Mechanics The conservation of mass is a fundamental concept of physics along with the conservation of energy and the conservation of momentum. Within some problem domain, the amount of mass remains constant–mass is neither created nor destroyed. This seems quite obvious, as long as we are not talking about black […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-095938.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:33:55Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-mass/"
+  },
+  {
+    "id": 41317,
+    "title": "Conservation of Momentum",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Momentum The conservation of momentum is a fundamental concept of physics along with the conservation of energy and the conservation of mass. Momentum is defined to be the mass of an object multiplied by its velocity. The conservation of momentum states that, within some problem domain, the amount of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-104032.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:33:39Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-momentum/"
+  },
+  {
+    "id": 41318,
+    "title": "Conservation of Energy",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Energy The conservation of energy is a fundamental concept of physics along with the conservation of mass and the conservation of momentum. Within some problem domain, the amount of energy remains constant, and energy is neither created nor destroyed. Energy can be converted from one form to another (potential […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-113504.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:33:22Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-energy/"
+  },
+  {
+    "id": 41319,
+    "title": "Navier-Stokes Equations",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Navier-Stokes Equation 3D Form of Navier-Stokes Equation On this slide, we show the three-dimensional unsteady form of the Navier-Stokes Equations. These equations describe how the velocity, pressure, temperature, and density of a moving fluid are related. In the early 1800’s, the equations were derived independently by G.G. Stokes in England and M. Navier in France. The […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-140851.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:30:54Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equations/"
+  },
+  {
+    "id": 41303,
+    "title": "Doppler Effect",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As any object moves through the air, the air near the object is disturbed. The disturbances are transmitted through the air at a distinct speed called the speed of sound. Sound is a sensation created in the human brain in response to small pressure fluctuations in the air. Sound […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-104750.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T15:29:54Z",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/"
+  },
+  {
     "id": 41304,
     "title": "Inlets",
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Inlets Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All turbine engines have an inlet to bring free stream air into the engine. […]",
@@ -34,59 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-11T15:28:40Z",
     "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/sound-waves/"
-  },
-  {
-    "id": 41308,
-    "title": "Low Subsonic",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because of the importance […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-134321.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:22:22Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/"
-  },
-  {
-    "id": 41309,
-    "title": "Transonic",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Transonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because of the […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-134947.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:22:06Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/"
-  },
-  {
-    "id": 41310,
-    "title": "Low Supersonic",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Low Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-135729.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:21:51Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/"
-  },
-  {
-    "id": 41311,
-    "title": "High Supersonic",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS High Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-140815.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:21:32Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/"
-  },
-  {
-    "id": 41312,
-    "title": "Hypersonic Cruise",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Cruise Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound through the air. Because […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-143318.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:21:15Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/"
-  },
-  {
-    "id": 41296,
-    "title": "Mass Flow Choking",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither created nor destroyed. The mass of any object is simply the volume that the object occupies times the density of the object. For a fluid (a liquid or a gas) the […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-mass-flow-rate-equations.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:19:52Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/"
   }
 ]
