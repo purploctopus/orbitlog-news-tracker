@@ -1,92 +1,92 @@
 [
   {
-    "id": 41366,
-    "title": "Turbofan Thrust",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Thrust A turbofan engine is the most modern variation of the basic gas turbine engine. As with other gas turbines, there is a core engine, whose parts and operation are discussed on a separate page. In the turbofan engine, the core engine is surrounded by a fan in the front […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbfan-600x453-1.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:23:25Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust/"
+    "id": 41137,
+    "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+    "summary": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December, ESA published a summary of the preliminary […]\r\nThe post ESA to Redesign Space Rider Recovery System Following Failed Drop Test appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redesign-Space-Rider-Recovery-System-Following-Failed-Drop-Test.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-10T06:00:28Z",
+    "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/"
   },
   {
-    "id": 41367,
-    "title": "Turboprop Thrust",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turboprop Thrust There are two main parts to a turboprop propulsion system, the core engine and the propeller. The core is very similar to a basic turbojet having a compressor, burner, and turbine. However, at the exit of the main turbine the hot exhaust gas is passed through an additional turbine, […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turboprob-600x452-1.gif",
+    "id": 41135,
+    "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+    "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:23:10Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turboprop-thrust/"
+    "publishedAt": "2026-12-10T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
   },
   {
-    "id": 41368,
-    "title": "Types of Gas Turbines",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Types of Gas Turbines To move an airplane through the air, we have to use some kind of propulsion system to generate thrust. The most widely used form of propulsion system for modern aircraft is the gas turbine engine. Turbine engines come in a variety of forms. Engine Types This page […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbine-types-e1751399394700-600x380-1.gif",
+    "id": 41136,
+    "title": "A Wet Turnaround for the Four Corners",
+    "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:21:42Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-gas-turbines/"
+    "publishedAt": "2026-12-10T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/"
   },
   {
-    "id": 41369,
-    "title": "Turbojet Engine",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbojet Engine Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and simplest type of gas turbine is the turbojet. How does a turbojet work? Engine Parts On this page we show a computer animation of a turbojet engine. The […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbojet-engine-flow.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:21:27Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-engine/"
+    "id": 41134,
+    "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+    "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-10T02:03:43Z",
+    "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
   },
   {
-    "id": 41370,
-    "title": "Afterburning Turbojet Engine",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Afterburning Turbojet Engine To move an airplane through the air, thrust is generated by some kind of propulsion system. Most modern fighter aircraft employ an afterburner on either a low bypass turbofan or a turbojet. On this page we will discuss some of the fundamentals of an afterburning turbojet. Engine Parts […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbojet-engine-flow.gif",
+    "id": 41133,
+    "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+    "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:21:12Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/afterburning-turbojet-engine/"
+    "publishedAt": "2026-12-09T23:16:19Z",
+    "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
   },
   {
-    "id": 41371,
-    "title": "Turbofan Engine",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Engine To move an airplane through the air, thrust is generated by some kind of propulsion system. Most modern airliners use turbofan engines because of their high thrust and good fuel efficiency. On this page, we will discuss some of the fundamentals of turbofan engines. Engine Parts A turbofan engine […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/turbofan-engine-flow.gif",
+    "id": 41132,
+    "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+    "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:20:55Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-engine/"
+    "publishedAt": "2026-12-09T21:58:09Z",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
   },
   {
-    "id": 41352,
-    "title": "Compressors",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Compressors Most modern passenger and military aircraft are powered by gas turbine engines, also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All turbine engines have a compressor to increase the pressure of the incoming air before it […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/compressor-600x452-1.gif",
+    "id": 41131,
+    "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+    "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:20:08Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/compressors/"
+    "publishedAt": "2026-12-09T20:41:16Z",
+    "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
   },
   {
-    "id": 41353,
-    "title": "Axial Compressors",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Axial Compressors There are two main types of compressors used in modern jet engines; axial compressors, which are discussed on this page, and centrifugal compressors which are discussed on another page. In the axial compressor, the air flows parallel to the axis of rotation. The compressor is composed of several rows […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/caxial-600x450-1.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:19:51Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/axial-compressors/"
+    "id": 41129,
+    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+    "summary": "Has the sleeping giant of the US space industry finally awoken?",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-09T19:50:20Z",
+    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
   },
   {
-    "id": 41354,
-    "title": "Centrifugal Compressors",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Centrifugal Compressors Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of jet engines, but all jet engines have some parts in common. All jet engines have a compressor to increase the pressure of the incoming air […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/centrifugalcompressor-600x450-1.gif",
+    "id": 41128,
+    "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+    "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:19:34Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/centrifugal-compressors/"
+    "publishedAt": "2026-12-09T19:47:42Z",
+    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
   },
   {
-    "id": 41355,
-    "title": "Power Turbines",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Power Turbines Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All gas turbine engines have a power turbine located downstream of the burner […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/powerturbine-600x451-1-e1784321579900.gif",
+    "id": 41130,
+    "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+    "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:19:09Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbines/"
+    "publishedAt": "2026-12-09T19:46:11Z",
+    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
   }
 ]

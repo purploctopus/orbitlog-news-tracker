@@ -1,92 +1,92 @@
 [
   {
-    "id": 41315,
-    "title": "Stagnation Temperature",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Stagnation Temperature As an object moves through a gas, the gas molecules near the object are disturbed and move around the object. Aerodynamic forces are generated between the gas and the object and the magnitude of these forces depend on many factors associated with the object and the gas. The speed of the object relative […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/stagtmp.gif",
+    "id": 41087,
+    "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+    "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:35:46Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/stagnation-temperature/"
+    "publishedAt": "2026-12-08T08:16:43Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
   },
   {
-    "id": 41316,
-    "title": "Conservation of Mass",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Solid Mechanics The conservation of mass is a fundamental concept of physics along with the conservation of energy and the conservation of momentum. Within some problem domain, the amount of mass remains constant–mass is neither created nor destroyed. This seems quite obvious, as long as we are not talking about black […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-095938.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:33:55Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-mass/"
+    "id": 41145,
+    "title": "First images from Roman space telescope unveiled",
+    "summary": "From the ESA Blogs.",
+    "imageUrl": "https://media.esa.int/global/public/on-demand/image/2026/12/402970/image-thumb__402970__fit_large/carina-4k.12690276.webp",
+    "newsSite": "ESA",
+    "publishedAt": "2026-12-08T08:00:00Z",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
   },
   {
-    "id": 41317,
-    "title": "Conservation of Momentum",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Momentum The conservation of momentum is a fundamental concept of physics along with the conservation of energy and the conservation of mass. Momentum is defined to be the mass of an object multiplied by its velocity. The conservation of momentum states that, within some problem domain, the amount of […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-104032.png",
+    "id": 41089,
+    "title": "Flooding Along the Saint Johns River",
+    "summary": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:33:39Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-momentum/"
+    "publishedAt": "2026-12-08T05:00:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/"
   },
   {
-    "id": 41318,
-    "title": "Conservation of Energy",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Energy The conservation of energy is a fundamental concept of physics along with the conservation of mass and the conservation of momentum. Within some problem domain, the amount of energy remains constant, and energy is neither created nor destroyed. Energy can be converted from one form to another (potential […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-113504.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:33:22Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-energy/"
+    "id": 41086,
+    "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+    "summary": "On Aug. 31, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…\r\nThe post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/romanfirstimages.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-08T02:45:00Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/"
   },
   {
-    "id": 41319,
-    "title": "Navier-Stokes Equations",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Navier-Stokes Equation 3D Form of Navier-Stokes Equation On this slide, we show the three-dimensional unsteady form of the Navier-Stokes Equations. These equations describe how the velocity, pressure, temperature, and density of a moving fluid are related. In the early 1800’s, the equations were derived independently by G.G. Stokes in England and M. Navier in France. The […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-140851.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:30:54Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/navier-stokes-equations/"
+    "id": 41085,
+    "title": "NASA Rejoices in First Images from Roman Space Telescope",
+    "summary": "NASA revealed the first images from the Nancy Grace Roman Space Telescope today, rejoicing not only in what they’ve seen so far, but what lies ahead. Roman just arrived at […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/Roman-collage-300x169.webp",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-07T23:27:11Z",
+    "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/"
   },
   {
-    "id": 41303,
-    "title": "Doppler Effect",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As any object moves through the air, the air near the object is disturbed. The disturbances are transmitted through the air at a distinct speed called the speed of sound. Sound is a sensation created in the human brain in response to small pressure fluctuations in the air. Sound […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-104750.png",
+    "id": 41084,
+    "title": "NASA’s Roman Space Telescope First Images Revealed",
+    "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:29:54Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/"
+    "publishedAt": "2026-12-07T23:12:16Z",
+    "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
   },
   {
-    "id": 41304,
-    "title": "Inlets",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Inlets Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All turbine engines have an inlet to bring free stream air into the engine. […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-113400.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:29:38Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlets/"
+    "id": 41083,
+    "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+    "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the sky roughly 1,000 times faster, according to NASA.",
+    "imageUrl": "https://live.staticflickr.com/65535/55695938833_95ebad448c_k.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-07T22:45:02Z",
+    "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"
   },
   {
-    "id": 41305,
-    "title": "Supersonic Nozzle",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Nozzle Nozzle Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All gas turbine engines have a nozzle to 1) produce thrust, 2) […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-114525.png",
+    "id": 41075,
+    "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+    "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:29:22Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-nozzle/"
+    "publishedAt": "2026-12-07T20:37:09Z",
+    "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
   },
   {
-    "id": 41306,
-    "title": "Aircraft Nozzle Interactive",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Nozzle Interactive With this simulation you can investigate how an aircraft nozzle produces thrust by changing the values of different factors that affect thrust. General Instructions This simulation is designed to be interactive. There are a variety of choices that you can make regarding the problem, analysis, and display of results. You make your selections […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-104750.png",
+    "id": 41076,
+    "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+    "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:28:57Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-nozzle-interactive/"
+    "publishedAt": "2026-12-07T20:36:30Z",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
   },
   {
-    "id": 41307,
-    "title": "Sound Waves Interactive",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Sound Waves Interactive With this simulator you can investigate how sound waves travel through the air. When you become experienced with this simulator and the physical principles behind the program, you can use a sleek version which loads faster on-line and does not include these instructions. Speed of a Sound As any […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-104750.png",
+    "id": 41077,
+    "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+    "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:28:40Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/sound-waves/"
+    "publishedAt": "2026-12-07T20:36:13Z",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
   }
 ]

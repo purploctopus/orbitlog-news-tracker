@@ -1,92 +1,92 @@
 [
   {
-    "id": 41346,
-    "title": "Forces in a Climb",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Forces in a Climb Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft. For an aircraft in cruise, the four forces are balanced, and the aircraft moves at a […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/climb.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:06:33Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/"
+    "id": 41144,
+    "title": "Latest updates: BepiColombo's arrival at Mercury",
+    "summary": "From the ESA Blogs.",
+    "imageUrl": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
+    "newsSite": "ESA",
+    "publishedAt": "2026-12-09T17:00:00Z",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
   },
   {
-    "id": 41347,
-    "title": "Airplane Cruise – Balanced Forces",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Cruise – Balanced Forces Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. A force is a vector quantity which means that it has both a magnitude (size) and a direction associated with it. If the size and direction of the forces acting on an […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/cruise.jpg",
+    "id": 41117,
+    "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+    "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/excite/2026/blog-posts/HRK01034.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:06:17Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise/"
+    "publishedAt": "2026-12-09T15:37:07Z",
+    "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
   },
   {
-    "id": 41348,
-    "title": "Range-Constant Velocity",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Range-Constant Velocity Speed As discussed on the airplane cruise slide, an airplane can maintain a constant speed and level flight, in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed as described […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/range-600x380-1.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:05:45Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/"
+    "id": 41116,
+    "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+    "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-09T14:03:21Z",
+    "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/"
   },
   {
-    "id": 41349,
-    "title": "Maximum Flight Time",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Maximum Flight Time Aircraft Range An airplane can cruise at a constant speed and level flight in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed, as described by Newton’s first law of […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/ftime-600x382-1.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:05:27Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/"
+    "id": 41115,
+    "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+    "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […]\nThe post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/AnySignal-Logo-Square-SpaceNews_1.png?fit=1024%2C1024&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-09T14:00:00Z",
+    "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/"
   },
   {
-    "id": 41350,
-    "title": "Range Summary",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Range Summary Cruise Conditions of an Aircraft’s Range Let’s summarize the information necessary to do a preliminary calculation of an aircraft’s range under cruise conditions. We are taking a very simple view of aircraft range for academic purposes. In reality, calculating the range is a complex problem because of the large […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/sumran-600x380-1.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:05:10Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-summary/"
+    "id": 41114,
+    "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+    "summary": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to the Italian Companies and Exchange Commission (CONSOB). The submission came on […]\nThe post ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ICEYE-Moves-Forward-with-Avio-Takeover-Bid-Submitting-Key-Regulatory-Filing.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-09T07:16:54Z",
+    "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"
   },
   {
-    "id": 41351,
-    "title": "Internal Combustion Engine",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Internal Combustion Engine Combustion Engines For the forty years following the first flight of the Wright brothers, airplanes used internal combustion engines to turn propellers to generate thrust. Today, most general aviation or private airplanes are still powered by propellers and internal combustion engines, much like your automobile engine. On this page we will discuss the fundamentals of […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/eng2-1.gif",
+    "id": 41113,
+    "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+    "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
+    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T16:04:49Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-combustion-engine/"
+    "publishedAt": "2026-12-09T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
   },
   {
-    "id": 41332,
-    "title": "Propeller Analysis",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Propeller Analysis Most general aviation or private airplanes are powered by internal combustion engines which turn propellers to generate thrust. The details of how a propeller generates thrust is very complex, but we can still learn a few of the fundamentals using the simplified momentum theory presented here. Propeller Propulsion System […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/propeller-analysis-600x450-1.gif",
+    "id": 41112,
+    "title": "Hunting for Hidden Fires in the Amazon",
+    "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:59:35Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/"
+    "publishedAt": "2026-12-09T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
   },
   {
-    "id": 41333,
-    "title": "Power Turbine Thermodynamics",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Power Turbine Thermodynamics Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of jet engines, but all jet engines have some parts in common, namely a turbine to drive the compressor. The job of the turbine is […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/turbine-thermodynamics-600x449-1.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:58:39Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbine-thermo/"
+    "id": 41111,
+    "title": "House and Senate Committees Release New NASA Authorization Bill",
+    "summary": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the Artemis program to […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2025/03/Ted-Cruz-March-2025-252x300.png",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-09T04:31:48Z",
+    "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/"
   },
   {
-    "id": 41334,
-    "title": "Interactive Nozzle",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Interactive Nozzle With this simulation you can investigate how a turbojet or rocket nozzle produces thrust by changing the values of different factors that affect thrust. By changing the shape of the nozzle and the flow conditions upstream and downstream, you can control both the amount of gas that passes through […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/propeller-analysis-600x450-1.gif",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:58:02Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/interactive-nozzle/"
+    "id": 41110,
+    "title": "HASC Releases Final FY2027 NDAA",
+    "summary": "The House Armed Services Committee released the final version of the FY2027 National Defense Authorization Act (NDAA) today. The 4,110 page bill includes other legislation, but in terms of funding […]",
+    "imageUrl": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-09T02:42:43Z",
+    "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/"
   },
   {
-    "id": 41335,
-    "title": "Let’s Be Specific!",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Let’s Be Specific! Specific Labels In the study of propulsion systems, we often encounter the term “specific” (specific fuel consumption, specific thrust, specific impulse, etc.). Specific is a scientific term meaning “divided by weight or mass.” You have probably encountered other “specific” terms in physics and chemistry. The specific volume of a gas is the […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/06/spec.gif",
+    "id": 41109,
+    "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+    "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T15:57:10Z",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lets-be-specific/"
+    "publishedAt": "2026-12-09T02:03:37Z",
+    "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/"
   }
 ]
