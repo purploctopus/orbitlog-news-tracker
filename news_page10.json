@@ -1,5 +1,32 @@
 [
   {
+    "id": 41104,
+    "title": "NASA Selects First Vendors for Space Weather Constellation",
+    "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-08T21:00:31Z",
+    "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+  },
+  {
+    "id": 41103,
+    "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+    "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…\r\nThe post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776.jpeg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-08T19:55:38Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/"
+  },
+  {
+    "id": 41093,
+    "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-08T18:04:11Z",
+    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
+  },
+  {
     "id": 41094,
     "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
     "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-08T17:46:49Z",
     "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/"
-  },
-  {
-    "id": 41101,
-    "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
-    "summary": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26808/PIA26808.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-08T17:46:07Z",
-    "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/"
-  },
-  {
-    "id": 41102,
-    "title": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
-    "summary": "Description NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The butte is estimated to be 650 feet (200 meters) tall. On the far right-hand side of the panorama is a separate butte nicknamed “Cordillera” separated by the […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26807/PIA26807.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-08T17:45:19Z",
-    "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/"
-  },
-  {
-    "id": 41092,
-    "title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
-    "summary": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation and fierce stellar winds from the large […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-08T17:39:48Z",
-    "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/"
   }
 ]

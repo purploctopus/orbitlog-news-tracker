@@ -1,5 +1,32 @@
 [
   {
+    "id": 41443,
+    "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+    "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1753423348.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-15T14:55:42Z",
+    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
+  },
+  {
+    "id": 41444,
+    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+    "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-15T14:49:30Z",
+    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
+  },
+  {
+    "id": 41442,
+    "title": "Hubble Reveals the Darker Side of Star Formation",
+    "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-15T13:25:33Z",
+    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+  },
+  {
     "id": 41441,
     "title": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
     "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quarter of 2028. In a 26 November presentation to Japan’s Space Development and Utilisation Subcommittee, JAXA revealed that additional development work […]\r\nThe post Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028 appeared first on European Spaceflight.",
@@ -61,32 +88,5 @@
     "newsSite": "Arstechnica",
     "publishedAt": "2026-12-14T21:28:02Z",
     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
-  },
-  {
-    "id": 41434,
-    "title": "Two of NASA’s next three private astronaut missions have no ride to space",
-    "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k.jpg",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-14T20:12:41Z",
-    "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
-  },
-  {
-    "id": 41433,
-    "title": "Cyclones Spinning in Opposite Directions",
-    "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-14T19:08:48Z",
-    "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
-  },
-  {
-    "id": 41432,
-    "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-    "summary": "\"We look forward to working with NASA.\"",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580.jpg",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-14T14:59:03Z",
-    "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/"
   }
 ]

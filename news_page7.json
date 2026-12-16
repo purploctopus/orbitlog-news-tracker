@@ -1,5 +1,32 @@
 [
   {
+    "id": 41133,
+    "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+    "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T23:16:19Z",
+    "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
+  },
+  {
+    "id": 41132,
+    "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+    "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T21:58:09Z",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+  },
+  {
+    "id": 41131,
+    "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+    "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T20:41:16Z",
+    "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
+  },
+  {
     "id": 41129,
     "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
     "summary": "Has the sleeping giant of the US space industry finally awoken?",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-09T18:14:54Z",
     "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/"
-  },
-  {
-    "id": 41122,
-    "title": "Finding the gaps in space situational awareness",
-    "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […]\nThe post Finding the gaps in space situational awareness appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-friedling-scaled.jpg?fit=1024%2C768&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-09T18:01:26Z",
-    "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/"
-  },
-  {
-    "id": 41118,
-    "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-    "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T17:33:54Z",
-    "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
-  },
-  {
-    "id": 41124,
-    "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-    "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T17:30:08Z",
-    "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
   }
 ]

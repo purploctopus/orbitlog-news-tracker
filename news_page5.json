@@ -1,5 +1,32 @@
 [
   {
+    "id": 41414,
+    "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
+    "summary": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agency) astronaut Jeremy Hansen. But the astronauts were […]",
+    "imageUrl": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-11T21:39:41Z",
+    "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"
+  },
+  {
+    "id": 41413,
+    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+    "summary": "Voyager 1 is now more than one light-day from Earth.",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-11T20:07:30Z",
+    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+  },
+  {
+    "id": 41165,
+    "title": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
+    "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s interest in acquiring Avio and ruled out launching a competing bid. In a 10 December announcement, Leonardo confirmed that its […]\nThe post Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30% appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Leonardo-to-Boost-Stake-in-Italian-Rocket-Builder-Avio-From-18-to-Nearly-30-Percent.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-11T06:00:47Z",
+    "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/"
+  },
+  {
     "id": 41163,
     "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
     "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Galaxies in the […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-10T16:12:40Z",
     "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
-  },
-  {
-    "id": 41142,
-    "title": "Space Force targets budget and procurement rules in next phase of reforms",
-    "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress.\nThe post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/261208-F-AT849-5349-scaled.jpg?fit=1024%2C681&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-10T15:36:06Z",
-    "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
-  },
-  {
-    "id": 41141,
-    "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
-    "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August announcement, ESA confirmed that it had signed the contract with […]\r\nThe post ESA Awards MaiaSpace Launcher Challenge Contract Months After Others appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-10T15:25:45Z",
-    "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/"
-  },
-  {
-    "id": 41140,
-    "title": "A new test for Space Force acquisition",
-    "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […]\nThe post A new test for Space Force acquisition appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-hernandez-baquero-scaled.jpg?fit=1024%2C768&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-10T15:03:03Z",
-    "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/"
   }
 ]
