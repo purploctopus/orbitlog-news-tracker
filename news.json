@@ -1,5 +1,23 @@
 [
   {
+    "id": 41465,
+    "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+    "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human…\nThe post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_station_2_3.png",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-16T23:45:12Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/"
+  },
+  {
+    "id": 41464,
+    "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+    "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T23:03:19Z",
+    "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
+  },
+  {
     "id": 41463,
     "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
     "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-16T13:16:11Z",
     "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
-  },
-  {
-    "id": 41456,
-    "title": "NASA’s Hubble Catches an Exploding Star",
-    "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T13:06:22Z",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
-  },
-  {
-    "id": 41454,
-    "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
-    "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct involvement despite the regional government having claimed its support, Spanish rocket builder PLD Space questioning the technical feasibility of launch operations, and no […]\nThe post Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality? appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-16T06:00:24Z",
-    "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/"
   }
 ]

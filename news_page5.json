@@ -1,5 +1,32 @@
 [
   {
+    "id": 41427,
+    "title": "Record Heat in California’s Coastal Waters",
+    "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-14T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+  },
+  {
+    "id": 41425,
+    "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+    "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-14T03:15:41Z",
+    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+  },
+  {
+    "id": 41424,
+    "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+    "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-14T01:15:02Z",
+    "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+  },
+  {
     "id": 41423,
     "title": "What’s Happening in Space Policy December 13-19, 2026",
     "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-12T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
-  },
-  {
-    "id": 41416,
-    "title": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
-    "summary": "Tonight the Senate approved the House-passed Continuing Resolution (CR) to fund the government through March 19, 2027. The bill was held up most of the day by Sen. Rick Scott […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-12T03:58:54Z",
-    "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
-  },
-  {
-    "id": 41415,
-    "title": "What comes next for the Space Development Agency",
-    "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […]\nThe post What comes next for the Space Development Agency appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-12T01:10:18Z",
-    "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
-  },
-  {
-    "id": 41414,
-    "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
-    "summary": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agency) astronaut Jeremy Hansen. But the astronauts were […]",
-    "imageUrl": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T21:39:41Z",
-    "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"
   }
 ]

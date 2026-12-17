@@ -1,5 +1,23 @@
 [
   {
+    "id": 41456,
+    "title": "NASA’s Hubble Catches an Exploding Star",
+    "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T13:06:22Z",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+  },
+  {
+    "id": 41454,
+    "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
+    "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct involvement despite the regional government having claimed its support, Spanish rocket builder PLD Space questioning the technical feasibility of launch operations, and no […]\nThe post Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality? appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-16T06:00:24Z",
+    "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/"
+  },
+  {
     "id": 41453,
     "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
     "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-15T16:32:13Z",
     "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/"
-  },
-  {
-    "id": 41445,
-    "title": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
-    "summary": "There is no excerpt because this is a protected post.\nThe post Protected: The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/PodcastEp107-AstronautPanel-16x9-Hero.jpg?fit=1024%2C576&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-15T15:36:14Z",
-    "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/"
-  },
-  {
-    "id": 41443,
-    "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
-    "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1753423348.jpg",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-15T14:55:42Z",
-    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
   }
 ]

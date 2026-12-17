@@ -1,5 +1,32 @@
 [
   {
+    "id": 41159,
+    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+    "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-10T16:30:00Z",
+    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+  },
+  {
+    "id": 41158,
+    "title": "Replica Spacesuit at Embassy of Italy",
+    "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-10T16:12:40Z",
+    "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+  },
+  {
+    "id": 41142,
+    "title": "Space Force targets budget and procurement rules in next phase of reforms",
+    "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress.\nThe post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/261208-F-AT849-5349-scaled.jpg?fit=1024%2C681&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-10T15:36:06Z",
+    "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
+  },
+  {
     "id": 41141,
     "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
     "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August announcement, ESA confirmed that it had signed the contract with […]\r\nThe post ESA Awards MaiaSpace Launcher Challenge Contract Months After Others appeared first on European Spaceflight.",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-10T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
-  },
-  {
-    "id": 41136,
-    "title": "A Wet Turnaround for the Four Corners",
-    "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-10T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/"
-  },
-  {
-    "id": 41134,
-    "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
-    "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-10T02:03:43Z",
-    "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
-  },
-  {
-    "id": 41133,
-    "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-    "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T23:16:19Z",
-    "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
   }
 ]
