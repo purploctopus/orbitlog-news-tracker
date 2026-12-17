@@ -1,5 +1,32 @@
 [
   {
+    "id": 41121,
+    "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+    "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system.  This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T17:28:00Z",
+    "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/"
+  },
+  {
+    "id": 41144,
+    "title": "Latest updates: BepiColombo's arrival at Mercury",
+    "summary": "From the ESA Blogs.",
+    "imageUrl": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
+    "newsSite": "ESA",
+    "publishedAt": "2026-12-09T17:00:00Z",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+  },
+  {
+    "id": 41117,
+    "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+    "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/excite/2026/blog-posts/HRK01034.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T15:37:07Z",
+    "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
+  },
+  {
     "id": 41116,
     "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
     "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
@@ -61,32 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-12-09T02:42:43Z",
     "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/"
-  },
-  {
-    "id": 41109,
-    "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-    "summary": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T02:03:37Z",
-    "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/"
-  },
-  {
-    "id": 41108,
-    "title": "House Appropriators Introduce CR Through March 19, 2027",
-    "summary": "The bipartisan leadership of the House Appropriations Committee introduced a Continuing Resolution today to keep the government funded through March 19, 2027. The existing CR expires on Friday at midnight. […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/05/tom-cole-May-9-2026-237x300.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-08T23:12:05Z",
-    "url": "https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/"
-  },
-  {
-    "id": 41107,
-    "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-    "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…\r\nThe post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-08-22-10-20-908.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-08T22:30:22Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/"
   }
 ]

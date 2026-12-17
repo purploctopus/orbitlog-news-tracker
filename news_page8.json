@@ -1,5 +1,32 @@
 [
   {
+    "id": 41143,
+    "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+    "summary": "From the ESA Blogs.",
+    "imageUrl": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp",
+    "newsSite": "ESA",
+    "publishedAt": "2026-12-10T09:40:00Z",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+  },
+  {
+    "id": 41137,
+    "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+    "summary": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December, ESA published a summary of the preliminary […]\r\nThe post ESA to Redesign Space Rider Recovery System Following Failed Drop Test appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redesign-Space-Rider-Recovery-System-Following-Failed-Drop-Test.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-10T06:00:28Z",
+    "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/"
+  },
+  {
+    "id": 41135,
+    "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+    "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-10T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+  },
+  {
     "id": 41136,
     "title": "A Wet Turnaround for the Four Corners",
     "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-09T19:47:42Z",
     "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
-  },
-  {
-    "id": 41130,
-    "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-    "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T19:46:11Z",
-    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
-  },
-  {
-    "id": 41126,
-    "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-    "summary": "The future of space exploration is taking shape in Houston.   The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.  The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T19:26:45Z",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
-  },
-  {
-    "id": 41127,
-    "title": "Senate Releases CR, NDAA, as Deadline Looms",
-    "summary": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on Friday. Later in the evening, […]",
-    "imageUrl": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-09T19:24:12Z",
-    "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/"
   }
 ]

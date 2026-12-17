@@ -1,5 +1,32 @@
 [
   {
+    "id": 41130,
+    "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+    "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T19:46:11Z",
+    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+  },
+  {
+    "id": 41126,
+    "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+    "summary": "The future of space exploration is taking shape in Houston.   The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.  The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T19:26:45Z",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
+  },
+  {
+    "id": 41127,
+    "title": "Senate Releases CR, NDAA, as Deadline Looms",
+    "summary": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on Friday. Later in the evening, […]",
+    "imageUrl": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-09T19:24:12Z",
+    "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/"
+  },
+  {
     "id": 41125,
     "title": "A Colorful View from the International Space Station",
     "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-09T17:29:13Z",
     "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/"
-  },
-  {
-    "id": 41121,
-    "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-    "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system.  This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T17:28:00Z",
-    "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/"
-  },
-  {
-    "id": 41144,
-    "title": "Latest updates: BepiColombo's arrival at Mercury",
-    "summary": "From the ESA Blogs.",
-    "imageUrl": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
-    "newsSite": "ESA",
-    "publishedAt": "2026-12-09T17:00:00Z",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
-  },
-  {
-    "id": 41117,
-    "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-    "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/excite/2026/blog-posts/HRK01034.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T15:37:07Z",
-    "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
   }
 ]
