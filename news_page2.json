@@ -1,5 +1,50 @@
 [
   {
+    "id": 41463,
+    "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+    "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T21:08:26Z",
+    "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+  },
+  {
+    "id": 41461,
+    "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+    "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […]\nThe post MVPCU: The Game-Changing Centralized Power Conditioning Unit appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-16T19:02:39Z",
+    "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/"
+  },
+  {
+    "id": 41462,
+    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+    "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T18:53:01Z",
+    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
+  },
+  {
+    "id": 41460,
+    "title": "OSIRIS-APEX Sees Earth from a Distance",
+    "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T16:45:01Z",
+    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
+  },
+  {
+    "id": 41459,
+    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+    "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T16:00:54Z",
+    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+  },
+  {
     "id": 41458,
     "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
     "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […]\nThe post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared first on SpaceNews.",
@@ -43,50 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-16T06:00:24Z",
     "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/"
-  },
-  {
-    "id": 41453,
-    "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-    "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
-  },
-  {
-    "id": 41452,
-    "title": "Aqua Satellite Eyes Punjab Fires",
-    "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
-  },
-  {
-    "id": 41451,
-    "title": "ESA Makes “Historic Decision” For Future Spaceflight",
-    "summary": "In a “historic decision,” the European Space Agency’s 23 Member States agreed today to develop their own capability to put astronauts in space and pursue other human and robotic spaceflight […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-16T00:57:43Z",
-    "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
-  },
-  {
-    "id": 41450,
-    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-    "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-16T00:39:49Z",
-    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
-  },
-  {
-    "id": 41449,
-    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-    "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.   The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T00:30:35Z",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
   }
 ]

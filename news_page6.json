@@ -1,5 +1,50 @@
 [
   {
+    "id": 41424,
+    "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+    "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-14T01:15:02Z",
+    "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+  },
+  {
+    "id": 41423,
+    "title": "What’s Happening in Space Policy December 13-19, 2026",
+    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2025/11/Mike-Johnson-official-photo-200x300.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-13T17:08:30Z",
+    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/"
+  },
+  {
+    "id": 41422,
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-13T16:59:26Z",
+    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+  },
+  {
+    "id": 41421,
+    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with…\r\nThe post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-13T13:23:52Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"
+  },
+  {
+    "id": 41420,
+    "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+    "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-13T12:59:40Z",
+    "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
+  },
+  {
     "id": 41419,
     "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
     "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
@@ -43,50 +88,5 @@
     "newsSite": "SpaceNews",
     "publishedAt": "2026-12-12T01:10:18Z",
     "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
-  },
-  {
-    "id": 41414,
-    "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
-    "summary": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agency) astronaut Jeremy Hansen. But the astronauts were […]",
-    "imageUrl": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T21:39:41Z",
-    "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"
-  },
-  {
-    "id": 41413,
-    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-    "summary": "Voyager 1 is now more than one light-day from Earth.",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-11T20:07:30Z",
-    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
-  },
-  {
-    "id": 41165,
-    "title": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
-    "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s interest in acquiring Avio and ruled out launching a competing bid. In a 10 December announcement, Leonardo confirmed that its […]\nThe post Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30% appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Leonardo-to-Boost-Stake-in-Italian-Rocket-Builder-Avio-From-18-to-Nearly-30-Percent.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-11T06:00:47Z",
-    "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/"
-  },
-  {
-    "id": 41163,
-    "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-    "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Galaxies in the […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/"
-  },
-  {
-    "id": 41164,
-    "title": "Twin Cyclones, Opposite Spin",
-    "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T05:00:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
   }
 ]

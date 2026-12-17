@@ -1,5 +1,50 @@
 [
   {
+    "id": 41122,
+    "title": "Finding the gaps in space situational awareness",
+    "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […]\nThe post Finding the gaps in space situational awareness appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-friedling-scaled.jpg?fit=1024%2C768&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-09T18:01:26Z",
+    "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/"
+  },
+  {
+    "id": 41118,
+    "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+    "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T17:33:54Z",
+    "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
+  },
+  {
+    "id": 41124,
+    "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+    "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T17:30:08Z",
+    "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
+  },
+  {
+    "id": 41119,
+    "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+    "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T17:30:08Z",
+    "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
+  },
+  {
+    "id": 41120,
+    "title": "NASA’s Europa Clipper Captures Crescent Earth",
+    "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system, where it […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26822/PIA26822.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T17:29:13Z",
+    "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/"
+  },
+  {
     "id": 41121,
     "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
     "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system.  This picture is composed of dozens of individual frames recorded by E-THEMIS […]",
@@ -43,50 +88,5 @@
     "newsSite": "SpaceNews",
     "publishedAt": "2026-12-09T14:00:00Z",
     "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/"
-  },
-  {
-    "id": 41114,
-    "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
-    "summary": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to the Italian Companies and Exchange Commission (CONSOB). The submission came on […]\nThe post ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ICEYE-Moves-Forward-with-Avio-Takeover-Bid-Submitting-Key-Regulatory-Filing.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-09T07:16:54Z",
-    "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"
-  },
-  {
-    "id": 41113,
-    "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-    "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view […]",
-    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
-  },
-  {
-    "id": 41112,
-    "title": "Hunting for Hidden Fires in the Amazon",
-    "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
-  },
-  {
-    "id": 41111,
-    "title": "House and Senate Committees Release New NASA Authorization Bill",
-    "summary": "The House and Senate committees that oversee NASA released the final text of a new 2026 NASA authorization bill today. The bipartisan bill reaffirms support for the Artemis program to […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2025/03/Ted-Cruz-March-2025-252x300.png",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-09T04:31:48Z",
-    "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/"
-  },
-  {
-    "id": 41110,
-    "title": "HASC Releases Final FY2027 NDAA",
-    "summary": "The House Armed Services Committee released the final version of the FY2027 National Defense Authorization Act (NDAA) today. The 4,110 page bill includes other legislation, but in terms of funding […]",
-    "imageUrl": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-09T02:42:43Z",
-    "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/"
   }
 ]
