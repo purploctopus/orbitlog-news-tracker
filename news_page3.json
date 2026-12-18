@@ -1,5 +1,23 @@
 [
   {
+    "id": 41462,
+    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+    "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T18:53:01Z",
+    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
+  },
+  {
+    "id": 41460,
+    "title": "OSIRIS-APEX Sees Earth from a Distance",
+    "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T16:45:01Z",
+    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
+  },
+  {
     "id": 41459,
     "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
     "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-16T05:01:00Z",
     "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
-  },
-  {
-    "id": 41451,
-    "title": "ESA Makes “Historic Decision” For Future Spaceflight",
-    "summary": "In a “historic decision,” the European Space Agency’s 23 Member States agreed today to develop their own capability to put astronauts in space and pursue other human and robotic spaceflight […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-16T00:57:43Z",
-    "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
-  },
-  {
-    "id": 41450,
-    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-    "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-16T00:39:49Z",
-    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
   }
 ]

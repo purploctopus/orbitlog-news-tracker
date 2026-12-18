@@ -1,5 +1,23 @@
 [
   {
+    "id": 41442,
+    "title": "Hubble Reveals the Darker Side of Star Formation",
+    "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-15T13:25:33Z",
+    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+  },
+  {
+    "id": 41441,
+    "title": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
+    "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quarter of 2028. In a 26 November presentation to Japan’s Space Development and Utilisation Subcommittee, JAXA revealed that additional development work […]\r\nThe post Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-15T06:00:49Z",
+    "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/"
+  },
+  {
     "id": 41440,
     "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
     "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-14T19:08:48Z",
     "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
-  },
-  {
-    "id": 41432,
-    "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-    "summary": "\"We look forward to working with NASA.\"",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580.jpg",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-14T14:59:03Z",
-    "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/"
-  },
-  {
-    "id": 41431,
-    "title": "NASA Data to Discovery Challenge",
-    "summary": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-14T14:44:48Z",
-    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
   }
 ]

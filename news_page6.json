@@ -1,5 +1,23 @@
 [
   {
+    "id": 41432,
+    "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+    "summary": "\"We look forward to working with NASA.\"",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-14T14:59:03Z",
+    "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/"
+  },
+  {
+    "id": 41431,
+    "title": "NASA Data to Discovery Challenge",
+    "summary": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-14T14:44:48Z",
+    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+  },
+  {
     "id": 41430,
     "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
     "summary": "From the ESA Blogs.",
@@ -70,23 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-12-13T17:08:30Z",
     "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/"
-  },
-  {
-    "id": 41422,
-    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-    "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-13T16:59:26Z",
-    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
-  },
-  {
-    "id": 41421,
-    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with…\r\nThe post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-13T13:23:52Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"
   }
 ]

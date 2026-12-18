@@ -1,5 +1,23 @@
 [
   {
+    "id": 41451,
+    "title": "ESA Makes “Historic Decision” For Future Spaceflight",
+    "summary": "In a “historic decision,” the European Space Agency’s 23 Member States agreed today to develop their own capability to put astronauts in space and pursue other human and robotic spaceflight […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-16T00:57:43Z",
+    "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+  },
+  {
+    "id": 41450,
+    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+    "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-16T00:39:49Z",
+    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+  },
+  {
     "id": 41449,
     "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
     "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.   The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-15T14:49:30Z",
     "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
-  },
-  {
-    "id": 41442,
-    "title": "Hubble Reveals the Darker Side of Star Formation",
-    "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-15T13:25:33Z",
-    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
-  },
-  {
-    "id": 41441,
-    "title": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
-    "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quarter of 2028. In a 26 November presentation to Japan’s Space Development and Utilisation Subcommittee, JAXA revealed that additional development work […]\r\nThe post Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028 appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-15T06:00:49Z",
-    "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/"
   }
 ]

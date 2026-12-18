@@ -1,5 +1,23 @@
 [
   {
+    "id": 41131,
+    "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+    "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-09T20:41:16Z",
+    "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
+  },
+  {
+    "id": 41129,
+    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+    "summary": "Has the sleeping giant of the US space industry finally awoken?",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-09T19:50:20Z",
+    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
+  },
+  {
     "id": 41128,
     "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
     "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-09T17:33:54Z",
     "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
-  },
-  {
-    "id": 41124,
-    "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-    "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T17:30:08Z",
-    "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
-  },
-  {
-    "id": 41119,
-    "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-    "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-09T17:30:08Z",
-    "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
   }
 ]

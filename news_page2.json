@@ -1,5 +1,23 @@
 [
   {
+    "id": 41472,
+    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+    "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-17T16:52:46Z",
+    "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+  },
+  {
+    "id": 41471,
+    "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+    "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […]\nThe post Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/spirit-electronics-square.png?fit=1024%2C1024&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-17T16:00:00Z",
+    "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/"
+  },
+  {
     "id": 41470,
     "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
     "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […]\nThe post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission appeared first on SpaceNews.",
@@ -70,23 +88,5 @@
     "newsSite": "SpaceNews",
     "publishedAt": "2026-12-16T19:02:39Z",
     "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/"
-  },
-  {
-    "id": 41462,
-    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-    "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T18:53:01Z",
-    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
-  },
-  {
-    "id": 41460,
-    "title": "OSIRIS-APEX Sees Earth from a Distance",
-    "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T16:45:01Z",
-    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
   }
 ]
