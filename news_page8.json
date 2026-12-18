@@ -1,92 +1,92 @@
 [
   {
-    "id": 41416,
-    "title": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
-    "summary": "Tonight the Senate approved the House-passed Continuing Resolution (CR) to fund the government through March 19, 2027. The bill was held up most of the day by Sen. Rick Scott […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-12T03:58:54Z",
-    "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
-  },
-  {
-    "id": 41415,
-    "title": "What comes next for the Space Development Agency",
-    "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […]\nThe post What comes next for the Space Development Agency appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-12T01:10:18Z",
-    "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
-  },
-  {
-    "id": 41414,
-    "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
-    "summary": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agency) astronaut Jeremy Hansen. But the astronauts were […]",
-    "imageUrl": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-11T21:39:41Z",
-    "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"
-  },
-  {
-    "id": 41413,
-    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-    "summary": "Voyager 1 is now more than one light-day from Earth.",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg",
+    "id": 41434,
+    "title": "Two of NASA’s next three private astronaut missions have no ride to space",
+    "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k.jpg",
     "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-11T20:07:30Z",
-    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+    "publishedAt": "2026-12-14T20:12:41Z",
+    "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
   },
   {
-    "id": 41165,
-    "title": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
-    "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s interest in acquiring Avio and ruled out launching a competing bid. In a 10 December announcement, Leonardo confirmed that its […]\nThe post Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30% appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Leonardo-to-Boost-Stake-in-Italian-Rocket-Builder-Avio-From-18-to-Nearly-30-Percent.webp",
+    "id": 41433,
+    "title": "Cyclones Spinning in Opposite Directions",
+    "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-14T19:08:48Z",
+    "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
+  },
+  {
+    "id": 41432,
+    "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+    "summary": "\"We look forward to working with NASA.\"",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-14T14:59:03Z",
+    "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/"
+  },
+  {
+    "id": 41431,
+    "title": "NASA Data to Discovery Challenge",
+    "summary": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-14T14:44:48Z",
+    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+  },
+  {
+    "id": 41430,
+    "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+    "summary": "From the ESA Blogs.",
+    "imageUrl": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972.webp",
+    "newsSite": "ESA",
+    "publishedAt": "2026-12-14T14:00:00Z",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments"
+  },
+  {
+    "id": 41429,
+    "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
+    "summary": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface of the Moon. Signed on 8 December at the Italian Embassy in Washington, the agreement formalises a Statement of Intent signed in March, just days after […]\nThe post Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italy-and-NASA-Formalise-Agreement-to-Build-and-Launch-Lunar-Habitat.webp",
     "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-11T06:00:47Z",
-    "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/"
+    "publishedAt": "2026-12-14T11:57:58Z",
+    "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/"
   },
   {
-    "id": 41163,
-    "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-    "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Galaxies in the […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg",
+    "id": 41428,
+    "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
+    "summary": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 December webinar, European Commission IRIS2 Critical Interfaces Manager Helmut Spitzl explained that the Commission intended to rely exclusively on Arianespace to deploy the constellation. […]\nThe post EU Preparing to Award Arianespace 22-Launch Contract for IRIS2 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/EU-Preparing-to-Award-Arianespace-22-Launch-Contract-for-IRIS2.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-14T06:00:26Z",
+    "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/"
+  },
+  {
+    "id": 41426,
+    "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+    "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/"
+    "publishedAt": "2026-12-14T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
   },
   {
-    "id": 41164,
-    "title": "Twin Cyclones, Opposite Spin",
-    "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg",
+    "id": 41427,
+    "title": "Record Heat in California’s Coastal Waters",
+    "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209.jpg",
     "newsSite": "NASA",
-    "publishedAt": "2026-12-11T05:00:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
+    "publishedAt": "2026-12-14T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
   },
   {
-    "id": 41162,
-    "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-    "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
+    "id": 41425,
+    "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+    "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg",
     "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-11T02:11:23Z",
-    "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
-  },
-  {
-    "id": 41161,
-    "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-    "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to…\nThe post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-10-23-21-32-337.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-11T01:46:57Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"
-  },
-  {
-    "id": 41160,
-    "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-    "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-10T22:55:00Z",
-    "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
+    "publishedAt": "2026-12-14T03:15:41Z",
+    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
   }
 ]
