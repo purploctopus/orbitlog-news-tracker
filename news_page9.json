@@ -1,5 +1,41 @@
 [
   {
+    "id": 41433,
+    "title": "Cyclones Spinning in Opposite Directions",
+    "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-14T19:08:48Z",
+    "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
+  },
+  {
+    "id": 41432,
+    "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+    "summary": "\"We look forward to working with NASA.\"",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-14T14:59:03Z",
+    "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/"
+  },
+  {
+    "id": 41431,
+    "title": "NASA Data to Discovery Challenge",
+    "summary": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-14T14:44:48Z",
+    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+  },
+  {
+    "id": 41430,
+    "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+    "summary": "From the ESA Blogs.",
+    "imageUrl": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972.webp",
+    "newsSite": "ESA",
+    "publishedAt": "2026-12-14T14:00:00Z",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments"
+  },
+  {
     "id": 41429,
     "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
     "summary": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface of the Moon. Signed on 8 December at the Italian Embassy in Washington, the agreement formalises a Statement of Intent signed in March, just days after […]\nThe post Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat appeared first on European Spaceflight.",
@@ -52,41 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-12-14T01:15:02Z",
     "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
-  },
-  {
-    "id": 41423,
-    "title": "What’s Happening in Space Policy December 13-19, 2026",
-    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2025/11/Mike-Johnson-official-photo-200x300.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-13T17:08:30Z",
-    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/"
-  },
-  {
-    "id": 41422,
-    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-    "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-13T16:59:26Z",
-    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
-  },
-  {
-    "id": 41421,
-    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with…\r\nThe post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-13T13:23:52Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"
-  },
-  {
-    "id": 41420,
-    "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-    "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-13T12:59:40Z",
-    "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
   }
 ]
