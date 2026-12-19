@@ -1,5 +1,23 @@
 [
   {
+    "id": 41419,
+    "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+    "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-13T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+  },
+  {
+    "id": 41418,
+    "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
+    "summary": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that ArianeGroup and SSC Space would make a go/no-go decision before the end of November, ahead of the winter shutdown at the […]\r\nThe post ESA Confirms First Themis Flight Test Will Not Take Place in 2026 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-12T06:00:24Z",
+    "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/"
+  },
+  {
     "id": 41417,
     "title": "APOD: 2026 December 12 – Phaethon’s Brood",
     "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-11T05:00:00Z",
     "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
-  },
-  {
-    "id": 41162,
-    "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-    "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-11T02:11:23Z",
-    "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
-  },
-  {
-    "id": 41161,
-    "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-    "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to…\nThe post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-10-23-21-32-337.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-11T01:46:57Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"
   }
 ]

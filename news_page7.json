@@ -1,5 +1,23 @@
 [
   {
+    "id": 41448,
+    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+    "summary": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-15T18:21:41Z",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+  },
+  {
+    "id": 41447,
+    "title": "Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028",
+    "summary": "The European Space Agency has secured support from its Member States to begin preparatory work on the development of a sovereign European crew transportation capability. However, whether that political commitment will be matched by the financial commitment needed to realise the ambition remains to be seen. Meeting in Rome on 15 December, ministers adopted the […]\nThe post Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Europes-Bid-for-Independent-Human-Spaceflight-Faces-Its-Real-Test-in-2028.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-15T18:06:07Z",
+    "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/"
+  },
+  {
     "id": 41446,
     "title": "Great Egret at NASA Kennedy",
     "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-15T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
-  },
-  {
-    "id": 41439,
-    "title": "Many Shades of Lake Magadi",
-    "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-15T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
-  },
-  {
-    "id": 41438,
-    "title": "Kazakhstan Joins the Artemis Accords",
-    "summary": "Kazakhstan joined the Artemis Accords yesterday in Miami on the sidelines of the G-20 summit. Home to the historic Baikonur Cosmodrome where Yuri Gagarin became the first human to orbit […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-14T23:41:13Z",
-    "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/"
   }
 ]

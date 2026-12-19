@@ -1,5 +1,23 @@
 [
   {
+    "id": 41501,
+    "title": "Evidence stacks up: Webb details some of first stars to form",
+    "summary": "From the ESA Blogs.",
+    "imageUrl": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
+    "newsSite": "ESA",
+    "publishedAt": "2026-12-18T13:00:00Z",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+  },
+  {
+    "id": 41488,
+    "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+    "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T13:00:00Z",
+    "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+  },
+  {
     "id": 41487,
     "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
     "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
@@ -70,23 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-12-17T22:42:01Z",
     "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
-  },
-  {
-    "id": 41478,
-    "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
-    "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1…\nThe post Ariane 6 to launch MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-17T22:29:45Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"
-  },
-  {
-    "id": 41479,
-    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-    "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-17T22:05:52Z",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
   }
 ]
