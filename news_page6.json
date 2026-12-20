@@ -1,5 +1,23 @@
 [
   {
+    "id": 41468,
+    "title": "Terra’s Parting Shot",
+    "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20000224.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-17T05:00:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+  },
+  {
+    "id": 41465,
+    "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+    "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human…\r\nThe post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_station_2_3.png",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-16T23:45:12Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/"
+  },
+  {
     "id": 41464,
     "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
     "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
@@ -70,23 +88,5 @@
     "newsSite": "Arstechnica",
     "publishedAt": "2026-12-16T14:43:16Z",
     "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
-  },
-  {
-    "id": 41455,
-    "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-    "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T13:16:11Z",
-    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
-  },
-  {
-    "id": 41456,
-    "title": "NASA’s Hubble Catches an Exploding Star",
-    "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T13:06:22Z",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
   }
 ]

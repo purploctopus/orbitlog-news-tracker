@@ -1,5 +1,23 @@
 [
   {
+    "id": 41455,
+    "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+    "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T13:16:11Z",
+    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
+  },
+  {
+    "id": 41456,
+    "title": "NASA’s Hubble Catches an Exploding Star",
+    "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T13:06:22Z",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+  },
+  {
     "id": 41454,
     "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
     "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct involvement despite the regional government having claimed its support, Spanish rocket builder PLD Space questioning the technical feasibility of launch operations, and no […]\nThe post Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality? appeared first on European Spaceflight.",
@@ -70,23 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-15T18:06:07Z",
     "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/"
-  },
-  {
-    "id": 41446,
-    "title": "Great Egret at NASA Kennedy",
-    "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-15T16:32:13Z",
-    "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/"
-  },
-  {
-    "id": 41466,
-    "title": "ESA Member States make historic decision for Europe’s future in space exploration",
-    "summary": "From the ESA Blogs.",
-    "imageUrl": "https://media.esa.int/global/public/common/image/2026/12/403126/image-thumb__403126__fit_large/103171.f1d359a6.webp",
-    "newsSite": "ESA",
-    "publishedAt": "2026-12-15T16:00:00Z",
-    "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
   }
 ]
