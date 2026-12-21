@@ -1,5 +1,23 @@
 [
   {
+    "id": 41480,
+    "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+    "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-17T22:42:01Z",
+    "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
+  },
+  {
+    "id": 41478,
+    "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
+    "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1…\r\nThe post Ariane 6 to launch MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-17T22:29:45Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"
+  },
+  {
     "id": 41479,
     "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
     "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
@@ -9,18 +27,9 @@
     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
   },
   {
-    "id": 41477,
-    "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-    "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-17T19:47:35Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/"
-  },
-  {
     "id": 41476,
     "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-    "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
+    "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\r\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
     "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-17T19:47:35Z",
@@ -79,14 +88,5 @@
     "newsSite": "SpaceNews",
     "publishedAt": "2026-12-17T15:52:56Z",
     "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/"
-  },
-  {
-    "id": 41469,
-    "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
-    "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before resuming. In a 16 December announcement, ICEYE explained that CONSOB had suspended its review for up to 15 calendar days. The company did not […]\nThe post Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Billion-Euros-Avio-Takeover-Bid.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-17T05:50:01Z",
-    "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/"
   }
 ]

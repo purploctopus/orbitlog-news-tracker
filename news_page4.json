@@ -1,5 +1,23 @@
 [
   {
+    "id": 41491,
+    "title": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
+    "summary": "Kenneth CarpenterNASA Goddard Space Flight Center The Artemis-enabled Stellar Imager (AeSI) represents a transformative opportunity to advance astrophysical imaging through the unique advantages of a lunar-based UV/optical interferometer. Building on the findings of our NIAC Phase I study, this proposal seeks to address key technical and scientific challenges required to realize AeSI and refine the […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carpenter.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T15:16:46Z",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/"
+  },
+  {
+    "id": 41501,
+    "title": "Evidence stacks up: Webb details some of first stars to form",
+    "summary": "From the ESA Blogs.",
+    "imageUrl": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
+    "newsSite": "ESA",
+    "publishedAt": "2026-12-18T13:00:00Z",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+  },
+  {
     "id": 41488,
     "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
     "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is […]",
@@ -29,7 +47,7 @@
   {
     "id": 41485,
     "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
-    "summary": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar surface. Speaking during a media briefing following a meeting of the ESA Council on 17 December, ESA Director of Human […]\nThe post ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another appeared first on European Spaceflight.",
+    "summary": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar surface. Speaking during a media briefing following a meeting of the ESA Council on 17 December, ESA Director of Human […]\r\nThe post ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another appeared first on European Spaceflight.",
     "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-18T06:00:27Z",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-17T23:11:51Z",
     "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
-  },
-  {
-    "id": 41480,
-    "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
-    "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-17T22:42:01Z",
-    "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
-  },
-  {
-    "id": 41478,
-    "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
-    "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1…\nThe post Ariane 6 to launch MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-17T22:29:45Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"
   }
 ]

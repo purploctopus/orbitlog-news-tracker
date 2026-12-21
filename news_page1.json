@@ -1,5 +1,23 @@
 [
   {
+    "id": 41520,
+    "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+    "summary": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December, member states agreed to reallocate €100 million in previously subscribed funding to support preparatory studies and technology […]\nThe post ESA to Launch European Crew Capsule Call as Early as February 2027 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-21T06:00:03Z",
+    "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/"
+  },
+  {
+    "id": 41519,
+    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+    "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+  },
+  {
     "id": 41518,
     "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
     "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
@@ -38,7 +56,7 @@
   {
     "id": 41514,
     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-    "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch…\nThe post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com.",
+    "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch…\r\nThe post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com.",
     "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-20-04-02-35-118.jpg",
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-20T04:17:49Z",
@@ -47,7 +65,7 @@
   {
     "id": 41513,
     "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
-    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…\nThe post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
+    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…\r\nThe post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
     "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg",
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-19T06:01:22Z",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-19T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
-  },
-  {
-    "id": 41510,
-    "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
-    "summary": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the Moon before […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-19T04:14:01Z",
-    "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
-  },
-  {
-    "id": 41509,
-    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-    "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-19T03:21:02Z",
-    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
   }
 ]

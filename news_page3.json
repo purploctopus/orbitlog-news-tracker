@@ -1,5 +1,23 @@
 [
   {
+    "id": 41492,
+    "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+    "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T15:27:54Z",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+  },
+  {
+    "id": 41493,
+    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+    "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T15:26:35Z",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
+  },
+  {
     "id": 41494,
     "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
     "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-18T15:17:31Z",
     "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/"
-  },
-  {
-    "id": 41491,
-    "title": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
-    "summary": "Kenneth CarpenterNASA Goddard Space Flight Center The Artemis-enabled Stellar Imager (AeSI) represents a transformative opportunity to advance astrophysical imaging through the unique advantages of a lunar-based UV/optical interferometer. Building on the findings of our NIAC Phase I study, this proposal seeks to address key technical and scientific challenges required to realize AeSI and refine the […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carpenter.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T15:16:46Z",
-    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/"
-  },
-  {
-    "id": 41501,
-    "title": "Evidence stacks up: Webb details some of first stars to form",
-    "summary": "From the ESA Blogs.",
-    "imageUrl": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
-    "newsSite": "ESA",
-    "publishedAt": "2026-12-18T13:00:00Z",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
   }
 ]

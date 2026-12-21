@@ -1,5 +1,23 @@
 [
   {
+    "id": 41510,
+    "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
+    "summary": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the Moon before […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-19T04:14:01Z",
+    "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
+  },
+  {
+    "id": 41509,
+    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+    "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-19T03:21:02Z",
+    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+  },
+  {
     "id": 41508,
     "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
     "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-18T15:42:24Z",
     "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
-  },
-  {
-    "id": 41492,
-    "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-    "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T15:27:54Z",
-    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
-  },
-  {
-    "id": 41493,
-    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-    "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T15:26:35Z",
-    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
   }
 ]
