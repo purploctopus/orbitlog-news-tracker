@@ -1,5 +1,14 @@
 [
   {
+    "id": 41438,
+    "title": "Kazakhstan Joins the Artemis Accords",
+    "summary": "Kazakhstan joined the Artemis Accords yesterday in Miami on the sidelines of the G-20 summit. Home to the historic Baikonur Cosmodrome where Yuri Gagarin became the first human to orbit […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-14T23:41:13Z",
+    "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/"
+  },
+  {
     "id": 41437,
     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,…\r\nThe post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
@@ -79,14 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-14T11:57:58Z",
     "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/"
-  },
-  {
-    "id": 41428,
-    "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
-    "summary": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 December webinar, European Commission IRIS2 Critical Interfaces Manager Helmut Spitzl explained that the Commission intended to rely exclusively on Arianespace to deploy the constellation. […]\nThe post EU Preparing to Award Arianespace 22-Launch Contract for IRIS2 appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/EU-Preparing-to-Award-Arianespace-22-Launch-Contract-for-IRIS2.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-14T06:00:26Z",
-    "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/"
   }
 ]

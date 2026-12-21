@@ -1,5 +1,14 @@
 [
   {
+    "id": 41457,
+    "title": "Everyone's pivoting to military space—except this deep space startup",
+    "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2.jpeg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-16T14:43:16Z",
+    "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
+  },
+  {
     "id": 41455,
     "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
     "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-15T18:21:41Z",
     "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
-  },
-  {
-    "id": 41447,
-    "title": "Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028",
-    "summary": "The European Space Agency has secured support from its Member States to begin preparatory work on the development of a sovereign European crew transportation capability. However, whether that political commitment will be matched by the financial commitment needed to realise the ambition remains to be seen. Meeting in Rome on 15 December, ministers adopted the […]\nThe post Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028 appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Europes-Bid-for-Independent-Human-Spaceflight-Faces-Its-Real-Test-in-2028.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-15T18:06:07Z",
-    "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/"
   }
 ]
