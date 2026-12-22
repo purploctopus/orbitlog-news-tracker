@@ -1,5 +1,14 @@
 [
   {
+    "id": 41534,
+    "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
+    "summary": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would welcome the UK’s participation. In an 18 December written parliamentary answer, Minister for Science, Innovation and Investment Chris McDonald confirmed that the […]\nThe post UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Confirms-It-Has-No-Plans-to-Join-EUs-IRIS2-Programme.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-22T06:00:50Z",
+    "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/"
+  },
+  {
     "id": 41532,
     "title": "International Space Station down to one coolant loop after failure",
     "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.…\nThe post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com.",
@@ -7,6 +16,15 @@
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-22T05:26:53Z",
     "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/"
+  },
+  {
+    "id": 41533,
+    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+    "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-22T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
   },
   {
     "id": 41531,
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-21T20:25:40Z",
     "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
-  },
-  {
-    "id": 41524,
-    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-    "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T19:56:24Z",
-    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
-  },
-  {
-    "id": 41523,
-    "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-    "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230.jpg",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-21T19:11:18Z",
-    "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/"
   }
 ]

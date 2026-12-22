@@ -1,5 +1,23 @@
 [
   {
+    "id": 41514,
+    "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+    "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch…\r\nThe post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-20-04-02-35-118.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-20T04:17:49Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+  },
+  {
+    "id": 41513,
+    "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…\r\nThe post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-19T06:01:22Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+  },
+  {
     "id": 41512,
     "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
     "summary": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 million equity investment in the facility. Speaking before the Scottish Affairs Committee on 9 December, Secretary of State for Scotland Douglas Alexander revealed the approximate size of the government’s stake […]\nThe post UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35% appeared first on European Spaceflight.",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-18T19:22:10Z",
     "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-  },
-  {
-    "id": 41503,
-    "title": "Space Station Festivities",
-    "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T17:10:13Z",
-    "url": "https://www.nasa.gov/image-article/space-station-festivities/"
-  },
-  {
-    "id": 41504,
-    "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-    "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T16:56:28Z",
-    "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
   }
 ]

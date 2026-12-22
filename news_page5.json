@@ -1,5 +1,23 @@
 [
   {
+    "id": 41498,
+    "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+    "summary": "John MatherNASA Goddard Space Flight Center  The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T15:21:17Z",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/"
+  },
+  {
+    "id": 41499,
+    "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+    "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T15:20:37Z",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/"
+  },
+  {
     "id": 41489,
     "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
     "summary": "Robert Hinshaw NASA Ames Research Center  MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to radiation-induced […]",
@@ -70,23 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-18T06:00:27Z",
     "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/"
-  },
-  {
-    "id": 41484,
-    "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-    "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
-  },
-  {
-    "id": 41483,
-    "title": "A Gold View of the Blue Planet",
-    "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T05:01:00Z",
-    "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
   }
 ]

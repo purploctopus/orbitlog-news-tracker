@@ -1,5 +1,23 @@
 [
   {
+    "id": 41452,
+    "title": "Aqua Satellite Eyes Punjab Fires",
+    "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
+  },
+  {
+    "id": 41451,
+    "title": "ESA Makes “Historic Decision” For Future Spaceflight",
+    "summary": "In a “historic decision,” the European Space Agency’s 23 Member States agreed today to develop their own capability to put astronauts in space and pursue other human and robotic spaceflight […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-16T00:57:43Z",
+    "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+  },
+  {
     "id": 41450,
     "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
     "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
@@ -70,23 +88,5 @@
     "newsSite": "Arstechnica",
     "publishedAt": "2026-12-15T14:55:42Z",
     "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
-  },
-  {
-    "id": 41444,
-    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-    "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-15T14:49:30Z",
-    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
-  },
-  {
-    "id": 41442,
-    "title": "Hubble Reveals the Darker Side of Star Formation",
-    "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-15T13:25:33Z",
-    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
   }
 ]
