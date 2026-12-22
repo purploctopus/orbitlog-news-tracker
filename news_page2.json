@@ -1,5 +1,50 @@
 [
   {
+    "id": 41529,
+    "title": "NASA Awards Contracts to Expand Moon Base Development",
+    "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T22:06:50Z",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+  },
+  {
+    "id": 41528,
+    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+    "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T21:27:20Z",
+    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
+  },
+  {
+    "id": 41527,
+    "title": "NASA Looks Ahead to Moon Base Mission Control",
+    "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T21:05:16Z",
+    "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
+  },
+  {
+    "id": 41525,
+    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T20:28:21Z",
+    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
+  },
+  {
+    "id": 41526,
+    "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+    "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
+    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T20:25:40Z",
+    "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
+  },
+  {
     "id": 41524,
     "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
     "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
@@ -43,50 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-21T06:00:03Z",
     "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/"
-  },
-  {
-    "id": 41519,
-    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-    "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
-  },
-  {
-    "id": 41518,
-    "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
-    "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-20T23:40:59Z",
-    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
-  },
-  {
-    "id": 41517,
-    "title": "What’s Happening in Space Policy December 20-31, 2026",
-    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is scheduled to […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2019/12/happy-holidays-penguin-300x234.png",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-20T16:29:04Z",
-    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/"
-  },
-  {
-    "id": 41516,
-    "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-    "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-20T14:24:25Z",
-    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
-  },
-  {
-    "id": 41515,
-    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-    "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-20T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
   }
 ]
