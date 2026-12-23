@@ -1,5 +1,23 @@
 [
   {
+    "id": 41519,
+    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+    "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+  },
+  {
+    "id": 41518,
+    "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+    "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-20T23:40:59Z",
+    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+  },
+  {
     "id": 41517,
     "title": "What’s Happening in Space Policy December 20-31, 2026",
     "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is scheduled to […]",
@@ -70,23 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-12-19T04:14:01Z",
     "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
-  },
-  {
-    "id": 41509,
-    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-    "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-19T03:21:02Z",
-    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
-  },
-  {
-    "id": 41508,
-    "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-    "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T23:22:21Z",
-    "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
   }
 ]

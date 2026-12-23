@@ -1,5 +1,23 @@
 [
   {
+    "id": 41539,
+    "title": "Italian startup Space Industries maps growth plans for new factory",
+    "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […]\nThe post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-22T17:24:28Z",
+    "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
+  },
+  {
+    "id": 41538,
+    "title": "Space Out in the Large Magellanic Cloud",
+    "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-22T15:57:10Z",
+    "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+  },
+  {
     "id": 41537,
     "title": "Congress is no longer reaffirming the Space Launch System",
     "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
@@ -70,23 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-12-21T22:43:02Z",
     "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
-  },
-  {
-    "id": 41529,
-    "title": "NASA Awards Contracts to Expand Moon Base Development",
-    "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T22:06:50Z",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-  },
-  {
-    "id": 41528,
-    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-    "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T21:27:20Z",
-    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
   }
 ]

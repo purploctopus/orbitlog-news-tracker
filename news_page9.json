@@ -1,5 +1,23 @@
 [
   {
+    "id": 41467,
+    "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+    "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-17T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+  },
+  {
+    "id": 41468,
+    "title": "Terra’s Parting Shot",
+    "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20000224.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-17T05:00:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+  },
+  {
     "id": 41465,
     "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
     "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human…\r\nThe post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com.",
@@ -70,23 +88,5 @@
     "newsSite": "SpaceNews",
     "publishedAt": "2026-12-16T15:00:00Z",
     "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/"
-  },
-  {
-    "id": 41457,
-    "title": "Everyone's pivoting to military space—except this deep space startup",
-    "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2.jpeg",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-16T14:43:16Z",
-    "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
-  },
-  {
-    "id": 41455,
-    "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-    "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T13:16:11Z",
-    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
   }
 ]
