@@ -1,5 +1,32 @@
 [
   {
+    "id": 41485,
+    "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
+    "summary": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar surface. Speaking during a media briefing following a meeting of the ESA Council on 17 December, ESA Director of Human […]\r\nThe post ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-18T06:00:27Z",
+    "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/"
+  },
+  {
+    "id": 41484,
+    "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+    "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+  },
+  {
+    "id": 41483,
+    "title": "A Gold View of the Blue Planet",
+    "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T05:01:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
+  },
+  {
     "id": 41482,
     "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
     "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
@@ -61,32 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-17T19:31:18Z",
     "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/"
-  },
-  {
-    "id": 41474,
-    "title": "Using space to fix the weather forecast with Rei Goffer",
-    "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […]\nThe post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-tomorrow-io-2000-1500.jpg?fit=1024%2C768&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-17T18:31:12Z",
-    "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/"
-  },
-  {
-    "id": 41473,
-    "title": "Northern Coalsack Nebula",
-    "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-17T17:13:58Z",
-    "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
-  },
-  {
-    "id": 41472,
-    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-    "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-17T16:52:46Z",
-    "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
   }
 ]
