@@ -1,5 +1,32 @@
 [
   {
+    "id": 41460,
+    "title": "OSIRIS-APEX Sees Earth from a Distance",
+    "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T16:45:01Z",
+    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
+  },
+  {
+    "id": 41459,
+    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+    "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-16T16:00:54Z",
+    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+  },
+  {
+    "id": 41458,
+    "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+    "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […]\nThe post Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/04/seagate-1.png?fit=414%2C414&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-16T15:00:00Z",
+    "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/"
+  },
+  {
     "id": 41457,
     "title": "Everyone's pivoting to military space—except this deep space startup",
     "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
@@ -61,32 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-12-16T00:57:43Z",
     "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
-  },
-  {
-    "id": 41450,
-    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-    "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-16T00:39:49Z",
-    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
-  },
-  {
-    "id": 41449,
-    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-    "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.   The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-16T00:30:35Z",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
-  },
-  {
-    "id": 41448,
-    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-    "summary": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-15T18:21:41Z",
-    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
   }
 ]

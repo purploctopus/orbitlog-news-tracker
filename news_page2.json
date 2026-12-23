@@ -1,5 +1,32 @@
 [
   {
+    "id": 41542,
+    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+    "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]",
+    "imageUrl": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-22T21:57:06Z",
+    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+  },
+  {
+    "id": 41541,
+    "title": "Starship Demonstrates Full Reusability on Flight 16",
+    "summary": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments of other rockets, including […]",
+    "imageUrl": "https://s.w.org/images/core/emoji/16.0.1/72x72/2728.png",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-22T21:09:42Z",
+    "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
+  },
+  {
+    "id": 41540,
+    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-22T20:29:55Z",
+    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+  },
+  {
     "id": 41539,
     "title": "Italian startup Space Industries maps growth plans for new factory",
     "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […]\nThe post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews.",
@@ -61,32 +88,5 @@
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-22T05:26:53Z",
     "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/"
-  },
-  {
-    "id": 41533,
-    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-    "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
-    "imageUrl": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-22T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
-  },
-  {
-    "id": 41531,
-    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-    "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T23:43:48Z",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
-  },
-  {
-    "id": 41530,
-    "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
-    "summary": "The 16th flight of SpaceX’s Starship lifted off almost on time today from Starbase, Texas for a planned 22 hour mission orbiting Earth. Flight 16 is the third Starship to […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2025/08/Starship-with-dimensions-IFT10-276x300.png",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-21T22:43:02Z",
-    "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
   }
 ]
