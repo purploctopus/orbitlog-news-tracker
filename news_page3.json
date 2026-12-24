@@ -1,5 +1,32 @@
 [
   {
+    "id": 41541,
+    "title": "Starship Demonstrates Full Reusability on Flight 16",
+    "summary": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments of other rockets, including […]",
+    "imageUrl": "https://s.w.org/images/core/emoji/16.0.1/72x72/2728.png",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-22T21:09:42Z",
+    "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
+  },
+  {
+    "id": 41540,
+    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-22T20:29:55Z",
+    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+  },
+  {
+    "id": 41539,
+    "title": "Italian startup Space Industries maps growth plans for new factory",
+    "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […]\nThe post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-22T17:24:28Z",
+    "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
+  },
+  {
     "id": 41538,
     "title": "Space Out in the Large Magellanic Cloud",
     "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-22T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
-  },
-  {
-    "id": 41531,
-    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-    "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T23:43:48Z",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
-  },
-  {
-    "id": 41530,
-    "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
-    "summary": "The 16th flight of SpaceX’s Starship lifted off almost on time today from Starbase, Texas for a planned 22 hour mission orbiting Earth. Flight 16 is the third Starship to […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2025/08/Starship-with-dimensions-IFT10-276x300.png",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-21T22:43:02Z",
-    "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
-  },
-  {
-    "id": 41529,
-    "title": "NASA Awards Contracts to Expand Moon Base Development",
-    "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T22:06:50Z",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
   }
 ]
