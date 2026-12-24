@@ -1,5 +1,32 @@
 [
   {
+    "id": 41488,
+    "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+    "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T13:00:00Z",
+    "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+  },
+  {
+    "id": 41487,
+    "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+    "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-18T12:00:01Z",
+    "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+  },
+  {
+    "id": 41486,
+    "title": "Perseverance Update: The Martian Graffiti Artist",
+    "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth.  The rocks of the crater interior […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T06:12:30Z",
+    "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
+  },
+  {
     "id": 41485,
     "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
     "summary": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar surface. Speaking during a media briefing following a meeting of the ESA Council on 17 December, ESA Director of Human […]\r\nThe post ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another appeared first on European Spaceflight.",
@@ -61,32 +88,5 @@
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-17T22:29:45Z",
     "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"
-  },
-  {
-    "id": 41479,
-    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-    "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-17T22:05:52Z",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
-  },
-  {
-    "id": 41476,
-    "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-    "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\r\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-17T19:47:35Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/"
-  },
-  {
-    "id": 41475,
-    "title": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
-    "summary": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeGroup confirmed that the appointment would take effect immediately and that Caroline Arnoux, director of Arianespace’s Ariane Business Unit, would serve as the company’s […]\nThe post ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Abruptly-Replaces-MaiaSpace-CEO-with-Head-of-Arianespace.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-17T19:31:18Z",
-    "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/"
   }
 ]

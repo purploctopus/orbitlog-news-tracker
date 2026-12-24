@@ -1,5 +1,32 @@
 [
   {
+    "id": 41538,
+    "title": "Space Out in the Large Magellanic Cloud",
+    "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-22T15:57:10Z",
+    "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+  },
+  {
+    "id": 41537,
+    "title": "Congress is no longer reaffirming the Space Launch System",
+    "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-22T15:22:25Z",
+    "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
+  },
+  {
+    "id": 41536,
+    "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+    "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […]\nThe post Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-22T15:00:00Z",
+    "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/"
+  },
+  {
     "id": 41535,
     "title": "NASA Reflects on Roman’s First Light",
     "summary": "NASA leadership revealed Roman's first images, showcasing the telescope’s unique strengths.",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-21T22:06:50Z",
     "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-  },
-  {
-    "id": 41528,
-    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-    "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T21:27:20Z",
-    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
-  },
-  {
-    "id": 41527,
-    "title": "NASA Looks Ahead to Moon Base Mission Control",
-    "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T21:05:16Z",
-    "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
-  },
-  {
-    "id": 41525,
-    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T20:28:21Z",
-    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
   }
 ]
