@@ -1,5 +1,14 @@
 [
   {
+    "id": 41562,
+    "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+    "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are used to keep the lab's electronics from overheating.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-24T13:35:32Z",
+    "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+  },
+  {
     "id": 41561,
     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
     "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-23T17:00:09Z",
     "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
-  },
-  {
-    "id": 41552,
-    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-    "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-23T16:02:41Z",
-    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
   }
 ]
