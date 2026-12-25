@@ -1,5 +1,14 @@
 [
   {
+    "id": 41473,
+    "title": "Northern Coalsack Nebula",
+    "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-17T17:13:58Z",
+    "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
+  },
+  {
     "id": 41472,
     "title": "NASA Updates Exploration Architecture to Align with Space Policy",
     "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-16T21:08:26Z",
     "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
-  },
-  {
-    "id": 41461,
-    "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-    "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […]\nThe post MVPCU: The Game-Changing Centralized Power Conditioning Unit appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-16T19:02:39Z",
-    "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/"
   }
 ]

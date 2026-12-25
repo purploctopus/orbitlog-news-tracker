@@ -1,5 +1,14 @@
 [
   {
+    "id": 41524,
+    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+    "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T19:56:24Z",
+    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
+  },
+  {
     "id": 41523,
     "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
     "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-20T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
-  },
-  {
-    "id": 41514,
-    "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-    "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch…\r\nThe post Starship Flight 16 set for launch with double catch attempt at Starbase appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-20-04-02-35-118.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-20T04:17:49Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
   }
 ]

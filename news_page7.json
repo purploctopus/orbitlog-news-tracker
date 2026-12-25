@@ -1,5 +1,14 @@
 [
   {
+    "id": 41503,
+    "title": "Space Station Festivities",
+    "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T17:10:13Z",
+    "url": "https://www.nasa.gov/image-article/space-station-festivities/"
+  },
+  {
     "id": 41504,
     "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
     "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-18T15:22:12Z",
     "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/"
-  },
-  {
-    "id": 41498,
-    "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-    "summary": "John MatherNASA Goddard Space Flight Center  The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T15:21:17Z",
-    "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/"
   }
 ]
