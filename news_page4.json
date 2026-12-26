@@ -1,5 +1,14 @@
 [
   {
+    "id": 41536,
+    "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+    "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […]\nThe post Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews.",
+    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1",
+    "newsSite": "SpaceNews",
+    "publishedAt": "2026-12-22T15:00:00Z",
+    "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/"
+  },
+  {
     "id": 41535,
     "title": "NASA Reflects on Roman’s First Light",
     "summary": "NASA leadership revealed Roman's first images, showcasing the telescope’s unique strengths.",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-21T21:05:16Z",
     "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
-  },
-  {
-    "id": 41525,
-    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T20:28:21Z",
-    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
   }
 ]

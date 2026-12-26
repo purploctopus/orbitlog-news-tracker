@@ -1,5 +1,14 @@
 [
   {
+    "id": 41546,
+    "title": "Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week",
+    "summary": "NASA is getting ready for at least two and possibly three spacewalks to fix yesterday’s sudden failure of an external cooling loop on the International Space Station. The first Extravehicular […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ISS-thermal-control-system-233x300.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-22T23:20:54Z",
+    "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/"
+  },
+  {
     "id": 41545,
     "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
     "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
@@ -79,14 +88,5 @@
     "newsSite": "Arstechnica",
     "publishedAt": "2026-12-22T15:22:25Z",
     "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
-  },
-  {
-    "id": 41536,
-    "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
-    "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […]\nThe post Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews.",
-    "imageUrl": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1",
-    "newsSite": "SpaceNews",
-    "publishedAt": "2026-12-22T15:00:00Z",
-    "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/"
   }
 ]

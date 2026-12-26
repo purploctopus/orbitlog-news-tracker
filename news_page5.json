@@ -1,5 +1,14 @@
 [
   {
+    "id": 41525,
+    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T20:28:21Z",
+    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
+  },
+  {
     "id": 41526,
     "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
     "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
@@ -79,14 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-12-20T16:29:04Z",
     "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/"
-  },
-  {
-    "id": 41516,
-    "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-    "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-20T14:24:25Z",
-    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
   }
 ]
