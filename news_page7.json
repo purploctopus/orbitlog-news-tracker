@@ -1,5 +1,14 @@
 [
   {
+    "id": 41505,
+    "title": "NASA Takes Quantum Communications to Skies",
+    "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-18T19:22:10Z",
+    "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+  },
+  {
     "id": 41503,
     "title": "Space Station Festivities",
     "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-18T15:22:33Z",
     "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/"
-  },
-  {
-    "id": 41497,
-    "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-    "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-18T15:22:12Z",
-    "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/"
   }
 ]

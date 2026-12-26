@@ -1,5 +1,14 @@
 [
   {
+    "id": 41555,
+    "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1763068255.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-23T21:00:50Z",
+    "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+  },
+  {
     "id": 41554,
     "title": "Starship Achieves Primary Goal with First Fully Recovered Flight",
     "summary": "Starship is on track to operate routinely as a platform for Starlink missions in 2027.",
@@ -79,14 +88,5 @@
     "newsSite": "SpacePolicyOnline.com",
     "publishedAt": "2026-12-22T23:20:54Z",
     "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/"
-  },
-  {
-    "id": 41545,
-    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-    "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447.jpg",
-    "newsSite": "Arstechnica",
-    "publishedAt": "2026-12-22T23:14:44Z",
-    "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
   }
 ]
