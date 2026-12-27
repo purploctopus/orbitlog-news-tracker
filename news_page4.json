@@ -1,5 +1,14 @@
 [
   {
+    "id": 41537,
+    "title": "Congress is no longer reaffirming the Space Launch System",
+    "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+    "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink.jpg",
+    "newsSite": "Arstechnica",
+    "publishedAt": "2026-12-22T15:22:25Z",
+    "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
+  },
+  {
     "id": 41536,
     "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
     "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […]\nThe post Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews.",
@@ -25,6 +34,15 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-22T06:00:50Z",
     "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/"
+  },
+  {
+    "id": 41568,
+    "title": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
+    "summary": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A spokesperson for the company said that an anticipated increase in the launch cadence of Europe’s Ariane 6 and Vega C rockets was one of the main drivers behind the expansion. In […]\nThe post ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Expands-Toulouse-Facility-to-Meet-Growing-European-Launch-Demand.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-22T06:00:46Z",
+    "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/"
   },
   {
     "id": 41532,
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-21T22:06:50Z",
     "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-  },
-  {
-    "id": 41528,
-    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-    "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T21:27:20Z",
-    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
-  },
-  {
-    "id": 41527,
-    "title": "NASA Looks Ahead to Moon Base Mission Control",
-    "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-21T21:05:16Z",
-    "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
   }
 ]
