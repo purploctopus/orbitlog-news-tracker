@@ -1,5 +1,14 @@
 [
   {
+    "id": 41569,
+    "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
+    "summary": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-27T16:17:55Z",
+    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/"
+  },
+  {
     "id": 41567,
     "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
     "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-24T05:05:00Z",
     "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
-  },
-  {
-    "id": 41558,
-    "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
-    "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-24T01:34:58Z",
-    "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
   }
 ]

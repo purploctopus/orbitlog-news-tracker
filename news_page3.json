@@ -1,5 +1,14 @@
 [
   {
+    "id": 41548,
+    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+    "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-23T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+  },
+  {
     "id": 41547,
     "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
     "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive rocket during a single mission.",
@@ -79,14 +88,5 @@
     "newsSite": "SpaceNews",
     "publishedAt": "2026-12-22T17:24:28Z",
     "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
-  },
-  {
-    "id": 41538,
-    "title": "Space Out in the Large Magellanic Cloud",
-    "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-22T15:57:10Z",
-    "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
   }
 ]

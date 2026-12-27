@@ -1,5 +1,14 @@
 [
   {
+    "id": 41558,
+    "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+    "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-24T01:34:58Z",
+    "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+  },
+  {
     "id": 41557,
     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
     "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
@@ -79,14 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-23T06:00:13Z",
     "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/"
-  },
-  {
-    "id": 41548,
-    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-    "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-23T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
   }
 ]
