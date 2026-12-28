@@ -1,5 +1,14 @@
 [
   {
+    "id": 41572,
+    "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+    "summary": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…\nThe post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-28T04:44:00Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"
+  },
+  {
     "id": 41570,
     "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
     "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
@@ -79,14 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-12-24T13:35:32Z",
     "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
-  },
-  {
-    "id": 41561,
-    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-24T10:00:00Z",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
   }
 ]
