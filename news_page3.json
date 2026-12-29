@@ -1,5 +1,32 @@
 [
   {
+    "id": 41559,
+    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+    "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-24T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+  },
+  {
+    "id": 41558,
+    "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+    "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-24T01:34:58Z",
+    "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+  },
+  {
+    "id": 41557,
+    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+    "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-23T22:42:08Z",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+  },
+  {
     "id": 41556,
     "title": "Humanity now has its first Fully Recoverable Rocket",
     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class…\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com.",
@@ -61,32 +88,5 @@
     "newsSite": "Arstechnica",
     "publishedAt": "2026-12-23T15:34:47Z",
     "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
-  },
-  {
-    "id": 41549,
-    "title": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
-    "summary": "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C rocket engine and a wet dress rehearsal of an integrated MIURA 5 first stage. The company confirmed it is still working toward an inaugural flight in the first half of 2027. In a 22 December statement to European Spaceflight, PLD […]\nThe post PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/PLD-Space-Completes-Key-MIURA-5-Engine-and-Integrated-Stage-Tests.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-23T06:00:13Z",
-    "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/"
-  },
-  {
-    "id": 41548,
-    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-    "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-23T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
-  },
-  {
-    "id": 41547,
-    "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-    "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive rocket during a single mission.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-22T23:26:38Z",
-    "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
   }
 ]
