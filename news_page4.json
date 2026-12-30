@@ -1,5 +1,14 @@
 [
   {
+    "id": 41561,
+    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-24T10:00:00Z",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  },
+  {
     "id": 41560,
     "title": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
     "summary": "French Space Minister Philippe Baptiste has expressed surprise at ArianeGroup’s abrupt removal of MaiaSpace CEO Yohann Leroy, cautioning against burdening the rocket builder with overly complex corporate processes. Speaking during an 18 December French-language appearance on BFM Business, Baptiste stressed that the ArianeGroup subsidiary’s ability to operate with the agility of a startup was central […]\nThe post French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO appeared first on European Spaceflight.",
@@ -79,14 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-23T16:02:41Z",
     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
-  },
-  {
-    "id": 41551,
-    "title": "Christmas in Low Earth Orbit",
-    "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-23T15:53:02Z",
-    "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
   }
 ]

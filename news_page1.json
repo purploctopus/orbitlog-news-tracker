@@ -1,5 +1,14 @@
 [
   {
+    "id": 41624,
+    "title": "ISS Cooling Loop B Back in Operation",
+    "summary": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk completed […]",
+    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
+    "newsSite": "SpacePolicyOnline.com",
+    "publishedAt": "2026-12-29T23:04:41Z",
+    "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/"
+  },
+  {
     "id": 41623,
     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
     "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed…\nThe post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com.",
@@ -79,14 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-29T07:57:26Z",
     "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/"
-  },
-  {
-    "id": 41614,
-    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-    "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-29T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
   }
 ]
