@@ -1,5 +1,41 @@
 [
   {
+    "id": 41631,
+    "title": "2026 NASA Engineering & Safety Center Honor Awards",
+    "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-30T20:20:27Z",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+  },
+  {
+    "id": 41630,
+    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+    "imageUrl": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-30T19:21:39Z",
+    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+  },
+  {
+    "id": 41629,
+    "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+    "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-30T19:07:59Z",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+  },
+  {
+    "id": 41628,
+    "title": "Snowy Chicago",
+    "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-30T16:33:12Z",
+    "url": "https://www.nasa.gov/image-article/snowy-chicago/"
+  },
+  {
     "id": 41627,
     "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
     "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safeguards protecting the country’s access to Starshield, Defence Minister Louise Sandher-Jones confirmed that the service is contracted under SpaceX’s standard terms and conditions. Rather […]\nThe post UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted appeared first on European Spaceflight.",
@@ -52,41 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-12-29T22:00:53Z",
     "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
-  },
-  {
-    "id": 41621,
-    "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
-    "summary": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229-in-airlock.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-29T21:47:58Z",
-    "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/"
-  },
-  {
-    "id": 41620,
-    "title": "NASA Awards Program Analysis, Support Services Contract",
-    "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-29T21:05:59Z",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
-  },
-  {
-    "id": 41619,
-    "title": "SLS for Artemis III Heads to Pad for Testing",
-    "summary": "The familiar orange rocket left the Vehicle Assembly Building early Monday morning, and is now preparing for fueling tests in early January.",
-    "imageUrl": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg",
-    "newsSite": "Space Scout",
-    "publishedAt": "2026-12-29T18:21:04Z",
-    "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/"
-  },
-  {
-    "id": 41618,
-    "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
-    "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-29T17:56:06Z",
-    "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
   }
 ]
