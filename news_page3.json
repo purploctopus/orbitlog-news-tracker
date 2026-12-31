@@ -1,8 +1,35 @@
 [
   {
+    "id": 41614,
+    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+    "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-29T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
+  },
+  {
+    "id": 41613,
+    "title": "Counting Down to 2027: Three",
+    "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-29T05:00:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
+  },
+  {
+    "id": 41612,
+    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.  A record 20 nations […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-28T20:58:44Z",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+  },
+  {
     "id": 41579,
     "title": "Avio’s Vega C launches all-Italian radar constellation",
-    "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega…\nThe post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com.",
+    "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega…\r\nThe post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com.",
     "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-scaled.jpg",
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-28T16:38:40Z",
@@ -29,7 +56,7 @@
   {
     "id": 41576,
     "title": "Avio Completes Third and Final Vega C Mission of 2026",
-    "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an Ariane 6 mission. The Vega C rocket lifted off from the […]\nThe post Avio Completes Third and Final Vega C Mission of 2026 appeared first on European Spaceflight.",
+    "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an Ariane 6 mission. The Vega C rocket lifted off from the […]\r\nThe post Avio Completes Third and Final Vega C Mission of 2026 appeared first on European Spaceflight.",
     "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Avio-Completes-Third-and-Final-Vega-C-Mission-of-2026.webp",
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-28T15:02:43Z",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-28T05:01:00Z",
     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
-  },
-  {
-    "id": 41572,
-    "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-    "summary": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…\nThe post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-28T04:44:00Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"
-  },
-  {
-    "id": 41570,
-    "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
-    "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/Menon-Arm.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-27T21:16:14Z",
-    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
-  },
-  {
-    "id": 41571,
-    "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-    "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/Kutryk-SAFER.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-27T20:55:45Z",
-    "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
   }
 ]

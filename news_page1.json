@@ -1,5 +1,32 @@
 [
   {
+    "id": 41634,
+    "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+    "summary": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in available SpaceX rideshare slots. In a 28 December Czech-language article for the Czech Astronomical Society, Brno Observatory and Planetarium director Jiří Dušek confirmed that the observatory’s BRNOsat […]\r\nThe post Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight-Falls-Through.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-31T06:00:24Z",
+    "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/"
+  },
+  {
+    "id": 41632,
+    "title": "APOD: 2026 December 31 – A Year of Launches",
+    "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year […]",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-31T05:05:00Z",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+  },
+  {
+    "id": 41633,
+    "title": "Counting Down to 2027: One",
+    "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-31T05:00:00Z",
+    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+  },
+  {
     "id": 41631,
     "title": "2026 NASA Engineering & Safety Center Honor Awards",
     "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-30T05:00:00Z",
     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
-  },
-  {
-    "id": 41624,
-    "title": "ISS Cooling Loop B Back in Operation",
-    "summary": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk completed […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-29T23:04:41Z",
-    "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/"
-  },
-  {
-    "id": 41623,
-    "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-    "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed…\nThe post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-30-32-365.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-29T22:41:56Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/"
-  },
-  {
-    "id": 41622,
-    "title": "Successful spacewalk complete; replacement coolant pump up and running",
-    "summary": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday's excursion, they successfully re-connected ammonia coolant lines to the new pump, clearing the way for flight controllers to power up the system.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_Menon_module_relocation.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-29T22:00:53Z",
-    "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
   }
 ]

@@ -1,5 +1,32 @@
 [
   {
+    "id": 41522,
+    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+    "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T16:36:57Z",
+    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+  },
+  {
+    "id": 41521,
+    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+    "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-21T15:00:28Z",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+  },
+  {
+    "id": 41520,
+    "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+    "summary": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December, member states agreed to reallocate €100 million in previously subscribed funding to support preparatory studies and technology […]\nThe post ESA to Launch European Crew Capsule Call as Early as February 2027 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-21T06:00:03Z",
+    "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/"
+  },
+  {
     "id": 41519,
     "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
     "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
@@ -61,32 +88,5 @@
     "newsSite": "NASASpaceflight",
     "publishedAt": "2026-12-19T06:01:22Z",
     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
-  },
-  {
-    "id": 41512,
-    "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
-    "summary": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 million equity investment in the facility. Speaking before the Scottish Affairs Committee on 9 December, Secretary of State for Scotland Douglas Alexander revealed the approximate size of the government’s stake […]\nThe post UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35% appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Governments-Ownership-Stake-in-SaxaVord-Revealed-to-Be-Around-35-Percent.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-19T06:00:22Z",
-    "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/"
-  },
-  {
-    "id": 41511,
-    "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-    "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-19T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
-  },
-  {
-    "id": 41510,
-    "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
-    "summary": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the Moon before […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-19T04:14:01Z",
-    "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
   }
 ]
