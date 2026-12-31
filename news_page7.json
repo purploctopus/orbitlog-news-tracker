@@ -1,5 +1,23 @@
 [
   {
+    "id": 41543,
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+    "imageUrl": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-22T22:28:49Z",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+  },
+  {
+    "id": 41542,
+    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+    "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]",
+    "imageUrl": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-22T21:57:06Z",
+    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+  },
+  {
     "id": 41541,
     "title": "Starship Demonstrates Full Reusability on Flight 16",
     "summary": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments of other rockets, including […]",
@@ -70,23 +88,5 @@
     "newsSite": "European Spaceflight",
     "publishedAt": "2026-12-22T06:00:50Z",
     "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/"
-  },
-  {
-    "id": 41568,
-    "title": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
-    "summary": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A spokesperson for the company said that an anticipated increase in the launch cadence of Europe’s Ariane 6 and Vega C rockets was one of the main drivers behind the expansion. In […]\nThe post ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Expands-Toulouse-Facility-to-Meet-Growing-European-Launch-Demand.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-22T06:00:46Z",
-    "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/"
-  },
-  {
-    "id": 41532,
-    "title": "International Space Station down to one coolant loop after failure",
-    "summary": "The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.…\r\nThe post International Space Station down to one coolant loop after failure appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-22T05:26:53Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/"
   }
 ]
