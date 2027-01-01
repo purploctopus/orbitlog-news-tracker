@@ -1,5 +1,23 @@
 [
   {
+    "id": 41628,
+    "title": "Snowy Chicago",
+    "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-30T16:33:12Z",
+    "url": "https://www.nasa.gov/image-article/snowy-chicago/"
+  },
+  {
+    "id": 41627,
+    "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+    "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safeguards protecting the country’s access to Starshield, Defence Minister Louise Sandher-Jones confirmed that the service is contracted under SpaceX’s standard terms and conditions. Rather […]\nThe post UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Offers-No-Assurances-That-Its-Access-to-Starshield-Wont-Be-Restricted.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-30T07:29:00Z",
+    "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/"
+  },
+  {
     "id": 41626,
     "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
     "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
@@ -70,23 +88,5 @@
     "newsSite": "Space Scout",
     "publishedAt": "2026-12-29T18:21:04Z",
     "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/"
-  },
-  {
-    "id": 41618,
-    "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
-    "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-29T17:56:06Z",
-    "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
-  },
-  {
-    "id": 41617,
-    "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-    "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches…\r\nThe post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com.",
-    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-3.jpg",
-    "newsSite": "NASASpaceflight",
-    "publishedAt": "2026-12-29T17:03:20Z",
-    "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/"
   }
 ]

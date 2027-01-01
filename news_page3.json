@@ -1,5 +1,23 @@
 [
   {
+    "id": 41618,
+    "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+    "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
+    "newsSite": "Spaceflight Now",
+    "publishedAt": "2026-12-29T17:56:06Z",
+    "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
+  },
+  {
+    "id": 41617,
+    "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+    "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches…\r\nThe post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-3.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-29T17:03:20Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/"
+  },
+  {
     "id": 41616,
     "title": "Dramatic, Colorful Scene in Orion A",
     "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
@@ -70,23 +88,5 @@
     "newsSite": "NASA",
     "publishedAt": "2026-12-28T15:13:01Z",
     "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
-  },
-  {
-    "id": 41576,
-    "title": "Avio Completes Third and Final Vega C Mission of 2026",
-    "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an Ariane 6 mission. The Vega C rocket lifted off from the […]\r\nThe post Avio Completes Third and Final Vega C Mission of 2026 appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Avio-Completes-Third-and-Final-Vega-C-Mission-of-2026.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-28T15:02:43Z",
-    "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/"
-  },
-  {
-    "id": 41575,
-    "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
-    "summary": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined questions surrounding the project’s financing and technical feasibility. In the following written interview with European Spaceflight, AERTH Space Solutions managing director Rodrigo Gomar […]\nThe post Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab appeared first on European Spaceflight.",
-    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Q-and-A-The-Man-Behind-Spains-Proposed-220-Million-Euro-Alcaraz-Space-Lab.webp",
-    "newsSite": "European Spaceflight",
-    "publishedAt": "2026-12-28T06:30:54Z",
-    "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/"
   }
 ]

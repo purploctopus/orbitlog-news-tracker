@@ -1,5 +1,23 @@
 [
   {
+    "id": 41576,
+    "title": "Avio Completes Third and Final Vega C Mission of 2026",
+    "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an Ariane 6 mission. The Vega C rocket lifted off from the […]\r\nThe post Avio Completes Third and Final Vega C Mission of 2026 appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Avio-Completes-Third-and-Final-Vega-C-Mission-of-2026.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-28T15:02:43Z",
+    "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/"
+  },
+  {
+    "id": 41575,
+    "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+    "summary": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined questions surrounding the project’s financing and technical feasibility. In the following written interview with European Spaceflight, AERTH Space Solutions managing director Rodrigo Gomar […]\nThe post Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab appeared first on European Spaceflight.",
+    "imageUrl": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Q-and-A-The-Man-Behind-Spains-Proposed-220-Million-Euro-Alcaraz-Space-Lab.webp",
+    "newsSite": "European Spaceflight",
+    "publishedAt": "2026-12-28T06:30:54Z",
+    "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/"
+  },
+  {
     "id": 41574,
     "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
     "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
@@ -70,23 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-12-26T16:07:23Z",
     "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
-  },
-  {
-    "id": 41565,
-    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-    "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-26T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
-  },
-  {
-    "id": 41564,
-    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-    "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-25T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
   }
 ]
