@@ -1,5 +1,41 @@
 [
   {
+    "id": 41612,
+    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.  A record 20 nations […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-28T20:58:44Z",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+  },
+  {
+    "id": 41579,
+    "title": "Avio’s Vega C launches all-Italian radar constellation",
+    "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega…\r\nThe post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com.",
+    "imageUrl": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-scaled.jpg",
+    "newsSite": "NASASpaceflight",
+    "publishedAt": "2026-12-28T16:38:40Z",
+    "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/"
+  },
+  {
+    "id": 41578,
+    "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+    "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Survey%20cover%20and%20Atrain.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-28T15:25:51Z",
+    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+  },
+  {
+    "id": 41577,
+    "title": "Webb Telescope Brings Hidden Stars to Light",
+    "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
+    "newsSite": "NASA",
+    "publishedAt": "2026-12-28T15:13:01Z",
+    "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+  },
+  {
     "id": 41576,
     "title": "Avio Completes Third and Final Vega C Mission of 2026",
     "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an Ariane 6 mission. The Vega C rocket lifted off from the […]\r\nThe post Avio Completes Third and Final Vega C Mission of 2026 appeared first on European Spaceflight.",
@@ -52,41 +88,5 @@
     "newsSite": "Spaceflight Now",
     "publishedAt": "2026-12-27T21:16:14Z",
     "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
-  },
-  {
-    "id": 41571,
-    "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-    "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/Kutryk-SAFER.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-27T20:55:45Z",
-    "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
-  },
-  {
-    "id": 41569,
-    "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
-    "summary": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
-    "imageUrl": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
-    "newsSite": "SpacePolicyOnline.com",
-    "publishedAt": "2026-12-27T16:17:55Z",
-    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/"
-  },
-  {
-    "id": 41567,
-    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-    "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
-    "newsSite": "NASA",
-    "publishedAt": "2026-12-27T05:05:00Z",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
-  },
-  {
-    "id": 41566,
-    "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
-    "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).",
-    "imageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
-    "newsSite": "Spaceflight Now",
-    "publishedAt": "2026-12-26T16:07:23Z",
-    "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
   }
 ]
